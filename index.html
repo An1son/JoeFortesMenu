@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Joe Fortes Menu | Digital Menu</title>
+    <!-- Fonts for English and Chinese -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- App Container for Mobile View Restriction on Desktop -->
+    <div class="app-container">
+        
+        <!-- Sticky Header Group (Fixes shifting glitch) -->
+        <div class="sticky-header-group">
+            <!-- Header -->
+            <header class="app-header">
+                <h1 class="logo">JOE FORTES</h1>
+                <p class="subtitle">Seafood & Chop House</p>
+            </header>
+
+            <!-- Category Tabs -->
+            <div class="tabs-wrapper">
+            <nav class="tabs-scroll" id="tabs-container">
+                <!-- User mentioned there are 6 menus in total. Here is the first one + 5 placeholders -->
+                <button class="menu-tab active" data-target="menu-1">
+                    <span class="tab-en">Dessert</span>
+                    <span class="tab-cn">甜点</span>
+                </button>
+                <button class="menu-tab" data-target="menu-2">
+                    <span class="tab-en">Wine List</span>
+                    <span class="tab-cn">酒单</span>
+                </button>
+                <button class="menu-tab" data-target="menu-3">
+                    <span class="tab-en">Happy Hour</span>
+                    <span class="tab-cn">欢乐时光</span>
+                </button>
+                <button class="menu-tab" data-target="menu-4">
+                    <span class="tab-en">Brunch</span>
+                    <span class="tab-cn">早午餐</span>
+                </button>
+                <button class="menu-tab" data-target="menu-5">
+                    <span class="tab-en">Lunch</span>
+                    <span class="tab-cn">午餐</span>
+                </button>
+                <button class="menu-tab" data-target="menu-6">
+                    <span class="tab-en">Dinner</span>
+                    <span class="tab-cn">晚餐</span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Main Menu Content Area -->
+        <main class="menu-pages" id="menu-pages">
+            
+            <!-- --- MENU 1: SWEET INDULGENCES --- -->
+            <section class="menu-page active" id="menu-1">
+                
+                <!-- Category Title & Notes -->
+                <div class="category-header fade-in">
+                    <h2 class="cat-title-en">SWEET INDULGENCES</h2>
+                    <h3 class="cat-title-cn">甜蜜享受</h3>
+                    <div class="divider"></div>
+                    <div class="cat-pricing">
+                        <p class="main-price">16 each | <span>每份 16 元</span></p>
+                        <p class="sub-price">* half portions available — 9.50 each<br><span>* 提供半份选项 — 每份 9.50 元</span></p>
+                    </div>
+                </div>
+
+                <!-- Items List -->
+                <div class="menu-items-list">
+                    
+                    <!-- Item 1 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">*TAHITIAN VANILLA CRÈME BRÛLÉE</span>
+                                <span class="name-cn">*大溪地香草焦糖布丁</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">house-made biscotti, whipped cream</span>
+                            <span class="desc-cn">自制意式脆饼，打发鲜奶油</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">*NEW YORK CHEESECAKE</span>
+                                <span class="name-cn">*纽约芝士蛋糕</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">traditional style, blueberry lemon compote</span>
+                            <span class="desc-cn">传统风格，蓝莓柠檬果酱</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.3s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">*TRADITIONAL TIRAMISU</span>
+                                <span class="name-cn">*传统提拉米苏</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">mascarpone cream, lady fingers, espresso, kahlua, baileys</span>
+                            <span class="desc-cn">马斯卡彭奶油，手指饼干，浓缩咖啡，咖啡利口酒，百利甜酒</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.4s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">CARROT CAKE</span>
+                                <span class="name-cn">胡萝卜蛋糕</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">spiced cake, pecans, cream cheese icing</span>
+                            <span class="desc-cn">香料蛋糕，山核桃，奶油芝士糖霜</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.5s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">JOE'S CHOCOLATE SIN CAKE</span>
+                                <span class="name-cn">乔的巧克力罪恶蛋糕</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">ganache, brandy, chocolate brittle</span>
+                            <span class="desc-cn">巧克力甘纳许，白兰地，巧克力脆片</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.6s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">PAVLOVA</span>
+                                <span class="name-cn">帕芙洛娃蛋糕</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">crisp meringue, fresh fruit, lemon curd, cream</span>
+                            <span class="desc-cn">酥脆蛋白霜，新鲜水果，柠檬凝乳，奶油</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.7s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">KEY LIME PIE</span>
+                                <span class="name-cn">青柠派</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">meringue brûlée, raspberry coulis</span>
+                            <span class="desc-cn">焦糖蛋白霜，树莓果酱</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 8 -->
+                    <div class="menu-item fade-in-up" style="animation-delay: 0.8s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">*ICE CREAM OR SORBET</span>
+                                <span class="name-cn">*冰淇淋或雪葩</span>
+                            </div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">ask your server for today's selection</span>
+                            <span class="desc-cn">请询问您的服务员今日口味</span>
+                        </div>
+                    </div>
+
+                    <!-- Item Special -->
+                    <div class="menu-item item-special fade-in-up" style="animation-delay: 0.9s;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <span class="name-en">DESSERT TRIO</span>
+                                <span class="name-cn">甜点三重奏</span>
+                            </div>
+                            <div class="item-price">24</div>
+                        </div>
+                        <div class="item-desc">
+                            <span class="desc-en">tahitian vanilla crème brûlée, tiramisu, new york cheesecake, whipped cream, biscotti</span>
+                            <span class="desc-cn">大溪地香草焦糖布丁、提拉米苏、纽约芝士蛋糕，配打发鲜奶油及意式脆饼</span>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="footer-spacer"></div>
+            </section>
+
+            <!-- --- MENU 2: WINE LIST --- -->
+            <section class="menu-page" id="menu-2">
+                <div class="category-header fade-in">
+                    <h2 class="cat-title-en">WINE LIST</h2>
+                    <h3 class="cat-title-cn">酒单</h3>
+                    <div class="divider"></div>
+                </div>
+
+                <!-- Corkage Policy -->
+                <div class="policy-box fade-in-up">
+                    <h4>CORKAGE POLICY</h4>
+                    <p class="desc-en">Guests are invited to bring 1 750mL bottle of wine for every 4 guests in their party. A corkage fee of $45 (not including taxes) will be applied to each bottle.</p>
+                    <p class="desc-cn">每4位客人可自带1瓶750毫升的葡萄酒。每瓶酒将收取45美元（不含税）的开瓶费。</p>
+                    <p class="desc-en">We welcome commercially produced wine that is not currently on our wine list. This includes wines on our list of a different vintage. Upon booking your reservation, please inform the Guest Services team that you are bringing in your own wine.</p>
+                    <p class="desc-cn">我们欢迎您自带未在我餐厅酒单上的商业化生产葡萄酒（包括不同年份）。预订时，请告知客务团队您将自带酒水。</p>
+                </div>
+
+                <!-- Section: WHITE WINES -->
+                <h3 class="wine-section-title fade-in-up">WHITE WINES <span class="cn">白葡萄酒</span></h3>
+
+                <h4 class="wine-sub-title fade-in-up">ALTERNATIVE WHITES <span class="cn">特色白葡萄酒</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Raimat Saira 2024, Albariño – Costers del Segre DO, Spain</div><div class="name-cn">Raimat Saira 2024, 阿尔巴利诺 – 西班牙科斯特斯德尔塞格雷</div></div><div class="item-price">60</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Boschendal Sommelier Selection 2024, Chenin Blanc – Coastal Region, South Africa</div><div class="name-cn">Boschendal 侍酒师精选 2024, 白诗南 – 南非海岸产区</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Quails' Gate 2025, Chenin Blanc – Okanagan Valley, BC</div><div class="name-cn">鹌鹑门 2025, 白诗南 – 加拿大不列颠哥伦比亚省欧肯那根谷</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Colomé Estate 2022, Torrontes – Salta, Argentina</div><div class="name-cn">Colomé Estate 2022, 特伦蒂斯 – 阿根廷萨尔塔</div></div><div class="item-price">65</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Moulin de Gassac 2024, Picpoul – Languedoc, France</div><div class="name-cn">Moulin de Gassac 2024, 皮克普 – 法国朗格多克</div></div><div class="item-price">68</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pieropan 2024 – Soave Classico DOC, Italy</div><div class="name-cn">Pieropan 2024 – 意大利苏阿维经典</div></div><div class="item-price">70</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Donnafugata Anthilia 2024 – Sicily DOC, Italy</div><div class="name-cn">Donnafugata Anthilia 2024 – 意大利西西里</div></div><div class="item-price">72</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Aia Vecchia 2024, Vermentino – Tuscany IGT, Italy</div><div class="name-cn">Aia Vecchia 2024, 维蒙蒂诺 – 意大利托斯卡纳</div></div><div class="item-price">75</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">San Marzano Talò 2024, Verdeca – Puglia IGP, Italy</div><div class="name-cn">San Marzano Talò 2024, 维尔德卡 – 意大利普利亚</div></div><div class="item-price">78</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">ViBC Le Vieux Pin Ava 2024, Rhone Blend – Okanagan Valley, BC</div><div class="name-cn">ViBC Le Vieux Pin Ava 2024, 罗纳混酿 – 卑诗省欧肯那根谷</div></div><div class="item-price">95</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Clos Thou Delice 2021, Petit/Gros Manseng – Jurançon Sec AP, France</div><div class="name-cn">Clos Thou Delice 2021, 小/大曼桑 – 法国朱朗松干白</div></div><div class="item-price">95</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Matteo Corregia La Val dei Preti 2018 – Roero Arneis DOCG, Italy</div><div class="name-cn">Matteo Corregia La Val dei Preti 2018 – 意大利罗埃罗阿内斯</div></div><div class="item-price">110</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Suavia Le Rive 2019, Garganega – Veronese IGT, Italy</div><div class="name-cn">Suavia Le Rive 2019, 加尔加内加 – 意大利维罗纳</div></div><div class="item-price">128</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Veyder-Malberg Liebedich 2022, Grüner Veltliner – Wachau DAC, Austria</div><div class="name-cn">Veyder-Malberg Liebedich 2022, 绿维特利纳 – 奥地利瓦豪</div></div><div class="item-price">128</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Schiopetto 2020, Friulano – Collio DOC, Italy</div><div class="name-cn">Schiopetto 2020, 弗留利 – 意大利科利奥</div></div><div class="item-price">140</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Borgo del Tiglio 2014 Malvasia Blanco – Collio DOC, Italy</div><div class="name-cn">Borgo del Tiglio 2014 白马尔瓦西亚 – 意大利科利奥</div></div><div class="item-price">145</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Vietti Derthona 2020, Timorasso – Colli Tortonesi DOC, Italy</div><div class="name-cn">Vietti Derthona 2020, 提摩拉索 – 意大利科利托托内西</div></div><div class="item-price">148</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Quintodecimo Giallo d'Arles 2022 – Greco di Tufo DOCG, Italy</div><div class="name-cn">Quintodecimo Giallo d'Arles 2022 – 意大利图法格雷科</div></div><div class="item-price">185</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine de Villaine 2021, Aligoté – Bouzeron AC, France</div><div class="name-cn">Domaine de Villaine 2021, 阿里高特 – 法国布泽龙</div></div><div class="item-price">195</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Ferraton Père & Fils Le Reverdy 2012 – Ermitage AC, Rhone Valley, France</div><div class="name-cn">Ferraton Père & Fils Le Reverdy 2012 – 法国罗纳河谷埃尔米塔日</div></div><div class="item-price">198</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Gómez Cruzado Montes Obarene 2017 – Rioja DOC, Spain</div><div class="name-cn">Gómez Cruzado Montes Obarene 2017 – 西班牙里奥哈</div></div><div class="item-price">200</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Borgo del Tiglio Studio di Bianco 2016 – Collio DOC, Italy</div><div class="name-cn">Borgo del Tiglio Studio di Bianco 2016 – 意大利科利奥</div></div><div class="item-price">265</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Benanti Pietra Marina 2018 – Etna Bianco Superiore DOC, Italy</div><div class="name-cn">Benanti Pietra Marina 2018 – 意大利埃特纳白葡萄酒</div></div><div class="item-price">425</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">PINOT GRIS, GRIGIO & BLANC <span class="cn">灰皮诺 / 灰比诺 / 白比诺</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">ViBC Gray Monk 2024, Pinot Gris – Okanagan Valley, BC</div><div class="name-cn">ViBC Gray Monk 2024, 灰皮诺 – 卑诗省欧肯那根谷</div></div><div class="item-price">56</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Kris 2024, Pinot Grigio – Delle Venezie DOC, Italy</div><div class="name-cn">Kris 2024, 灰皮诺 – 意大利威尼斯</div></div><div class="item-price">60</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Alderlea Vineyards 2023, Pinot Gris – Cowichan Valley, BC</div><div class="name-cn">Alderlea Vineyards 2023, 灰皮诺 – 卑诗省考伊恒谷</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Cantina Kaltern 2024, Pinot Grigio – Sudtirol-Alto Adige DOC, Italy</div><div class="name-cn">Cantina Kaltern 2024, 灰皮诺 – 意大利南蒂罗尔</div></div><div class="item-price">68</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Burrowing Owl 2025, Pinot Gris – Okanagan Valley, BC</div><div class="name-cn">穴鸮 2025, 灰皮诺 – 卑诗省欧肯那根谷</div></div><div class="item-price">70</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Weinbach Clos des Capuchins 2019, Pinot Gris – Alsace AC, France</div><div class="name-cn">Domaine Weinbach Clos des Capuchins 2019, 灰皮诺 – 法国阿尔萨斯</div></div><div class="item-price">165</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">RIESLING <span class="cn">雷司令</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Wakefield Estate Label 2025 – Clare Valley, Australia</div><div class="name-cn">Wakefield Estate Label 2025 – 澳大利亚克莱尔谷</div></div><div class="item-price">60</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Moraine Winery 2023 – Okanagan Valley, BC</div><div class="name-cn">Moraine Winery 2023 – 卑诗省欧肯那根谷</div></div><div class="item-price">60</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Tantalus Vineyards Old Vines 2022 – Okanagan Valley, BC</div><div class="name-cn">Tantalus Vineyards 老藤 2022 – 卑诗省欧肯那根谷</div></div><div class="item-price">110</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Eva Fricke Kiedrich 2021 – Rheingau, Germany</div><div class="name-cn">Eva Fricke Kiedrich 2021 – 德国莱茵高</div></div><div class="item-price">138</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">SAUVIGNON BLANC & BLENDS <span class="cn">长相思及混酿</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Oyster Bay 2025 – Marlborough, New Zealand</div><div class="name-cn">Oyster Bay 2025 – 新西兰马尔堡</div></div><div class="item-price">58</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Whitehaven 2024 – Marlborough, New Zealand</div><div class="name-cn">Whitehaven 2024 – 新西兰马尔堡</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pascal Jolivet Attitude 2023 – Loire Valley IGP, France</div><div class="name-cn">Pascal Jolivet Attitude 2023 – 法国卢瓦尔河谷</div></div><div class="item-price">80</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Seven Hills Winery 2022 – Columbia Valley, Washington</div><div class="name-cn">Seven Hills Winery 2022 – 美国哥伦比亚河谷华盛顿州</div></div><div class="item-price">86</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Greywacke 2023 – Marlborough, New Zealand</div><div class="name-cn">Greywacke 2023 – 新西兰马尔堡</div></div><div class="item-price">95</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Château la Rabotine 2024 – Sancerre AOP, France</div><div class="name-cn">Château la Rabotine 2024 – 法国桑塞尔</div></div><div class="item-price">110</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">St. Supéry 2022 – Napa Valley, California</div><div class="name-cn">St. Supéry 2022 – 美国加州纳帕谷</div></div><div class="item-price">135</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine de Chevalier 2019 Grand Cru Classé – Pessac-Léognan AC, France</div><div class="name-cn">Domaine de Chevalier 2019 列级庄 – 法国佩萨克-雷奥良</div></div><div class="item-price">395</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">CHARDONNAY <span class="cn">霞多丽</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">J Lohr Riverstone 2020 – Monterey, California 375mL</div><div class="name-cn">J Lohr Riverstone 2020 – 美国加州蒙特雷 375mL</div></div><div class="item-price">36</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Novellum 2024 – Languedoc-Roussillon, France</div><div class="name-cn">Novellum 2024 – 法国朗格多克-鲁西永</div></div><div class="item-price">62</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Lord de la Ragotière 2023 – Loire Valley IGP, France</div><div class="name-cn">Lord de la Ragotière 2023 – 法国卢瓦尔河谷</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Little Engine Silver 2023 – Okanagan Valley, BC</div><div class="name-cn">Little Engine Silver 2023 – 卑诗省欧肯那根谷</div></div><div class="item-price">76</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">La Crema 2022 – Sonoma Coast, California</div><div class="name-cn">La Crema 2022 – 美国索诺玛海岸</div></div><div class="item-price">80</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">William Fevre 2024 – Petit Chablis AC, France</div><div class="name-cn">William Fevre 2024 – 法国小夏布利</div></div><div class="item-price">105</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Painted Rock 2023 – Okanagan Valley, BC</div><div class="name-cn">Painted Rock 2023 – 卑诗省欧肯那根谷</div></div><div class="item-price">105</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Giant Steps 2021 – Yarra Valley, Australia</div><div class="name-cn">Giant Steps 2021 – 澳大利亚雅拉谷</div></div><div class="item-price">110</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Collet 2023 – Chablis AC, France</div><div class="name-cn">Domaine Collet 2023 – 法国夏布利</div></div><div class="item-price">115</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Chartron et Trebuchet 2022 – Pouilly-Fuissé AOC, France</div><div class="name-cn">Chartron et Trebuchet 2022 – 法国普伊-富赛</div></div><div class="item-price">125</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Freemark Abbey 2022 – Napa Valley, California</div><div class="name-cn">Freemark Abbey 2022 – 美国纳帕谷</div></div><div class="item-price">140</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Little Engine Gold 2021 – Okanagan Valley, BC</div><div class="name-cn">CO Little Engine Gold 2021 – 卑诗省欧肯那根谷</div></div><div class="item-price">140</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">St. Innocent Freedom Hill Vineyard 2020 – Willamette Valley, Oregon</div><div class="name-cn">St. Innocent Freedom Hill Vineyard 2020 – 美国俄勒冈威拉米特谷</div></div><div class="item-price">165</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Rombauer 2023 – Carneros, California</div><div class="name-cn">Rombauer 2023 – 美国卡内罗斯</div></div><div class="item-price">170</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine J.A. Ferret 2021 – Pouilly-Fuissé AC, France</div><div class="name-cn">Domaine J.A. Ferret 2021 – 法国普伊-富赛</div></div><div class="item-price">188</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Checkmate Fool's Mate 2021 – Okanagan Valley, BC</div><div class="name-cn">Checkmate Fool's Mate 2021 – 卑诗省欧肯那根谷</div></div><div class="item-price">198</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Hess Collection The Lioness 2016 – Napa Valley, California</div><div class="name-cn">Hess Collection The Lioness 2016 – 美国纳帕谷</div></div><div class="item-price">205</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Louis Jadot Montée de Tonnerre 2020 – Chablis 1er Cru AC, France</div><div class="name-cn">CO Louis Jadot Montée de Tonnerre 2020 – 法国夏布利一级园</div></div><div class="item-price">220</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Louis Jadot 2020 – Meursault AC, France</div><div class="name-cn">Louis Jadot 2020 – 法国默尔索</div></div><div class="item-price">225</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Leflaive 2022 Mâcon-Verzé AC – Côte d'Or, France</div><div class="name-cn">Domaine Leflaive 2022 – 法国马贡-韦尔泽</div></div><div class="item-price">249</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Bachelet-Monnot 2020 – Chassagne-Montrachet AC, France</div><div class="name-cn">Bachelet-Monnot 2020 – 法国夏山-蒙哈榭</div></div><div class="item-price">295</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Bitouzet-Prieur Clos du Cromin 2020 – Meursault AC, France</div><div class="name-cn">Bitouzet-Prieur Clos du Cromin 2020 – 法国默尔索</div></div><div class="item-price">300</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Signorello Estate Hope's Cuvée 2020 – Napa Valley, California</div><div class="name-cn">Signorello Estate Hope's Cuvée 2020 – 美国纳帕谷</div></div><div class="item-price">325</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Billaud-Simon Les Preuses 2021 – Chablis Grand Cru AC, France</div><div class="name-cn">Billaud-Simon Les Preuses 2021 – 法国夏布利特级园</div></div><div class="item-price">375</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Louis Jadot Domaine Héritiers 2016 – Corton-Charlemagne AC, France</div><div class="name-cn">Louis Jadot Domaine Héritiers 2016 – 法国科尔通-查理曼</div></div><div class="item-price">750</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine de Montille Le Cailleret 2020 – Puligny-Montrachet 1er Cru AC, France</div><div class="name-cn">Domaine de Montille Le Cailleret 2020 – 法国普利尼-蒙哈榭一级园</div></div><div class="item-price">795</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">GEWÜRZTRAMINER <span class="cn">琼瑶浆</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Mt. Boucherie 2022 – Golden Mile Bench, BC</div><div class="name-cn">Mt. Boucherie 2022 – 卑诗省黄金里程碑台地</div></div><div class="item-price">60</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Zind-Humbrecht Roche Calcaire 2020 – Alsace AC, France</div><div class="name-cn">Domaine Zind-Humbrecht Roche Calcaire 2020 – 法国阿尔萨斯</div></div><div class="item-price">148</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">ROSÉ <span class="cn">桃红轻酒</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Poplar Grove 2021 – Okanagan Valley, BC</div><div class="name-cn">Poplar Grove 2021 – 卑诗省欧肯那根谷</div></div><div class="item-price">58</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pasquiers 2023, Grenache/Cinsault – Pays d'Oc, France</div><div class="name-cn">Pasquiers 2023, 歌海娜/神索 – 法国奥克</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Louis Jadot 2022, Gamay Noir – Coteaux Bourguignons AOC, France</div><div class="name-cn">Louis Jadot 2022, 黑佳美 – 法国勃艮第</div></div><div class="item-price">78</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Prieuré de Montézargues 2023 – Tavel AC, France</div><div class="name-cn">Prieuré de Montézargues 2023 – 法国塔维尔</div></div><div class="item-price">88</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Abbatucci Cuvée Faustine 2021 – Corsica, France</div><div class="name-cn">Domaine Abbatucci Cuvée Faustine 2021 – 法国科西嘉</div></div><div class="item-price">105</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">French Door Estate Winery 2022 – Black Sage Bench, BC 1.5L</div><div class="name-cn">French Door Estate Winery 2022 – 卑诗省黑贤者台地 1.5L</div></div><div class="item-price">170</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Gerard Bertrand Clos du Temple 2019 – Languedoc-Cabrieres, France</div><div class="name-cn">Gerard Bertrand Clos du Temple 2019 – 法国朗格多克</div></div><div class="item-price">325</div></div>
+                </div>
+                
+                <!-- Section: SPARKLING & CHAMPAGNE -->
+                <h3 class="wine-section-title fade-in-up mt-5">SPARKLING & CHAMPAGNE <span class="cn">起泡酒 & 香槟</span></h3>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Lamarca NV, Prosecco DOC – Veneto, Italy</div><div class="name-cn">Lamarca NV, 普罗塞克 – 意大利威尼托</div></div><div class="item-price">68</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Fitzpatrick Family Vineyards 2021, Cremant – Okanagan Valley, BC</div><div class="name-cn">Fitzpatrick Family Vineyards 2021, 克雷芒 – 卑诗省欧肯那根谷</div></div><div class="item-price">68</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Unsworth Charme de L'Ile NV, Rosé – Cowichan Valley, BC</div><div class="name-cn">Unsworth Charme de L'Ile NV, 桃红起泡 – 卑诗省考伊恒谷</div></div><div class="item-price">68</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Cave de Lugny Cremant de Bourgogne NV Rosé – France</div><div class="name-cn">Cave de Lugny 勃艮第克雷芒 NV 桃红 – 法国</div></div><div class="item-price">72</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Keltis Mario Rozé 2020, Brut Nature – Lower Styria, Slovenia</div><div class="name-cn">Keltis Mario Rozé 2020, 天然极干 – 斯洛文尼亚下施蒂里亚</div></div><div class="item-price">78</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Nino Franco Rustico NV, Brut – Valdobbiadene Prosecco Superiore DOCG, Italy</div><div class="name-cn">Nino Franco Rustico NV, 极干 – 意大利瓦尔多比亚德内普罗塞克</div></div><div class="item-price">80</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Deutz NV, Brut Classic – Aÿ, France 375ml</div><div class="name-cn">Deutz NV, 经典极干 – 法国艾伊 375ml</div></div><div class="item-price">88</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Blue Mountain 2022, Brut Rosé – Okanagan Falls, BC</div><div class="name-cn">Blue Mountain 2022, 极干桃红 – 卑诗省欧肯那根瀑布</div></div><div class="item-price">98</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Roederer Estate NV, Brut – Anderson Valley, California</div><div class="name-cn">Roederer Estate NV, 极干 – 美国加州安德森谷</div></div><div class="item-price">135</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Bellavista Alma NV Cuvée Brut, Franciacorta DOCG – Lombardy, Italy</div><div class="name-cn">Bellavista Alma NV, 极干 – 意大利弗朗齐亚柯达</div></div><div class="item-price">148</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pere Ventura Gran Reserva 2015, Brut, Cava – Catalonia, Spain</div><div class="name-cn">Pere Ventura Gran Reserva 2015, 卡瓦极干 – 西班牙卡塔罗尼亚</div></div><div class="item-price">149</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Piper Heidsieck NV, Brut – Reims, France</div><div class="name-cn">Piper Heidsieck NV, 极干 – 法国兰斯</div></div><div class="item-price">160</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Nicolas Feuillatte Réserve Exclusive NV, Brut Rosé – Chouilly, France</div><div class="name-cn">Nicolas Feuillatte Réserve Exclusive NV, 桃红极干 – 法国</div></div><div class="item-price">175</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Laurent-Perrier La Cuvée NV, Brut – Tours-sur-Marne, France</div><div class="name-cn">Laurent-Perrier La Cuvée NV, 极干 – 法国</div></div><div class="item-price">180</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Racines Grande Reserve NV – Santa Rita Hills, California</div><div class="name-cn">Racines Grande Reserve NV – 美国圣丽塔山</div></div><div class="item-price">198</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pol Roger 2012, Brut Rosé – Epernay, France</div><div class="name-cn">Pol Roger 2012, 极干桃红 – 法国埃佩尔奈</div></div><div class="item-price">325</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Gardet 2012, Extra Brut – Chigney-les-Roses, France 1.5L</div><div class="name-cn">Gardet 2012, 特级极干 – 法国 1.5L</div></div><div class="item-price">398</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Veuve Clicquot La Grande Dame 2012 – Reims, France</div><div class="name-cn">Veuve Clicquot La Grande Dame 2012 – 法国兰斯</div></div><div class="item-price">595</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Ployez-Jacquemart Liesse d'Harbonville 2002, Brut – Ludes, France</div><div class="name-cn">Ployez-Jacquemart Liesse d'Harbonville 2002, 极干 – 法国</div></div><div class="item-price">625</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Dom Perignon 2012, Brut – Epernay, France</div><div class="name-cn">Dom Perignon 2012, 极干 – 法国埃佩尔奈</div></div><div class="item-price">675</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Louis Roederer Cristal 2012, Brut – Reims, France</div><div class="name-cn">Louis Roederer Cristal 2012, 极干 – 法国兰斯</div></div><div class="item-price">695</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Armand de Brignac Gold NV, Brut – Montagne de Reims, France</div><div class="name-cn">Armand de Brignac Gold NV, 极干 – 法国兰斯山</div></div><div class="item-price">715</div></div>
+                </div>
+
+                <!-- Section: RED WINES -->
+                <h3 class="wine-section-title fade-in-up mt-5">RED WINES <span class="cn">红葡萄酒</span></h3>
+                
+                <h4 class="wine-sub-title fade-in-up">PINOT NOIR & GAMAY NOIR <span class="cn">黑皮诺 & 黑佳美</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Rust Wine Co. 2022, Gamay Noir – Similkameen Valley, BC</div><div class="name-cn">Rust Wine Co. 2022, 黑佳美 – 卑诗省西米尔卡米恩谷</div></div><div class="item-price">60</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Willm Reserve 2023 – Alsace AC, France</div><div class="name-cn">Willm Reserve 2023 – 法国阿尔萨斯</div></div><div class="item-price">72</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">JoieFarm En Famille 2023, Pinot Meunier – Naramata Bench, BC</div><div class="name-cn">JoieFarm En Famille 2023, 黑皮诺莫尼耶 – 卑诗省纳拉马塔台地</div></div><div class="item-price">80</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Unsworth Vineyards 2022 – Cowichan Valley, BC</div><div class="name-cn">Unsworth Vineyards 2022 – 卑诗省考伊恒谷</div></div><div class="item-price">80</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Château des Tours Les Tours 2023, Gamay Noir – Brouilly AOP, France</div><div class="name-cn">Château des Tours Les Tours 2023, 黑佳美 – 法国布鲁伊</div></div><div class="item-price">88</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Stoller Family Estate 2021, Pinot Noir – Willamette Valley, Oregon</div><div class="name-cn">Stoller Family Estate 2021, 黑皮诺 – 美国俄勒冈威拉米特谷</div></div><div class="item-price">88</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Carson Naramata Vineyard 2022 – Okanagan Valley, BC</div><div class="name-cn">Carson Naramata Vineyard 2022 – 卑诗省欧肯那根谷</div></div><div class="item-price">105</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">La Crema 2021 – Sonoma Coast, California</div><div class="name-cn">La Crema 2021 – 美国索诺玛海岸</div></div><div class="item-price">108</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Henricsson Vineyard 2018 – Okanagan Valley, BC</div><div class="name-cn">Henricsson Vineyard 2018 – 卑诗省欧肯那根谷</div></div><div class="item-price">135</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Jean Foillard Côte du Py 2023, Gamay Noir – Morgon AOP, France</div><div class="name-cn">Jean Foillard Côte du Py 2023, 黑佳美 – 法国摩贡</div></div><div class="item-price">155</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Hartford Court 2018 – Marin County, California</div><div class="name-cn">Hartford Court 2018 – 美国加州马林县</div></div><div class="item-price">158</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Paul Lato Matinee 2020 – Santa Barbara County, California</div><div class="name-cn">Paul Lato Matinee 2020 – 美国加州圣巴巴拉县</div></div><div class="item-price">168</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">St. Innocent Temperance Hill Vineyard 2021 – Eola-Amity Hills AVA, Oregon</div><div class="name-cn">St. Innocent Temperance Hill Vineyard 2021 – 美国俄勒冈</div></div><div class="item-price">198</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Martin's Lane Naramata Ranch Vineyard 2020 – Okanagan Valley, BC</div><div class="name-cn">Martin's Lane Naramata Ranch Vineyard 2020 – 卑诗省欧肯那根谷</div></div><div class="item-price">198</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Ramey 2016, Russian River Valley – Sonoma County, California</div><div class="name-cn">Ramey 2016, 俄罗斯河谷 – 美国索诺玛县</div></div><div class="item-price">205</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Résonance Découverte Vineyard 2017 – Dundee Hills AVA, Oregon</div><div class="name-cn">Résonance Découverte Vineyard 2017 – 美国俄勒冈邓迪山</div></div><div class="item-price">205</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine de Montille 2020 – Bourgogne AC, France</div><div class="name-cn">Domaine de Montille 2020 – 法国勃艮第</div></div><div class="item-price">210</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Patz & Hall Pisoni Vineyard 2017 – Santa Lucia Highlands, California</div><div class="name-cn">Patz & Hall Pisoni Vineyard 2017 – 美国加州圣卢西亚高地</div></div><div class="item-price">235</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Blue Mountain Vineyard Reserve Cuvée 2022 – Okanagan Valley, BC 1.5L</div><div class="name-cn">Blue Mountain Vineyard Reserve Cuvée 2022 – 卑诗省 1.5L</div></div><div class="item-price">239</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Nicolas Jay L'Ensemble 2019 – Willamette Valley, Oregon</div><div class="name-cn">Nicolas Jay L'Ensemble 2019 – 美国俄勒冈威拉米特谷</div></div><div class="item-price">278</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Camus Père & Fils 2010 – Chambertin Grand Cru AC, France</div><div class="name-cn">Domaine Camus Père & Fils 2010 – 法国香贝丹特级园</div></div><div class="item-price">498</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Chateau de la Tours Cuvée Classique 2019 – Clos Vougeot Grand Cru AC, France</div><div class="name-cn">Chateau de la Tours Cuvée Classique 2019 – 法国武若特级园</div></div><div class="item-price">625</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Louis Jadot 2017 – Echezeaux Grand Cru AC, France</div><div class="name-cn">Louis Jadot 2017 – 法国埃谢索特级园</div></div><div class="item-price">749</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">MERLOT & BLENDS <span class="cn">梅洛及混酿</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Tinhorn Creek 2022 – Okanagan Valley, BC</div><div class="name-cn">Tinhorn Creek 2022 – 卑诗省欧肯那根谷</div></div><div class="item-price">60</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">J Lohr Los Osos 2019 – Paso Robles, California</div><div class="name-cn">J Lohr Los Osos 2019 – 美国帕索罗布尔斯</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Smith Montpetit Muse 2023, Merlot/Cab. Franc – Similkameen Valley, BC</div><div class="name-cn">Smith Montpetit Muse 2023, 梅洛/品丽珠 – 卑诗省</div></div><div class="item-price">72</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Burrowing Owl 2022 – Okanagan Valley, BC</div><div class="name-cn">穴鸮 2022 – 卑诗省欧肯那根谷</div></div><div class="item-price">88</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Luke 2019, Wahluke Slope – Columbia Valley, Washington</div><div class="name-cn">Luke 2019, 华利克坡 – 美国哥伦比亚河谷</div></div><div class="item-price">105</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">LaStella Allegretto 2020 – Okanagan Valley, BC</div><div class="name-cn">LaStella Allegretto 2020 – 卑诗省欧肯那根谷</div></div><div class="item-price">122</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">L'Orme de Rauzan-Gassies 2016 – Haut-Médoc AOC, France</div><div class="name-cn">L'Orme de Rauzan-Gassies 2016 – 法国上梅多克</div></div><div class="item-price">148</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Osoyoos Larose Le Grand Vin 2014 – Okanagan Valley, BC</div><div class="name-cn">Osoyoos Larose Le Grand Vin 2014 – 卑诗省欧肯那根谷</div></div><div class="item-price">175</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Duckhorn 2022 – Napa Valley, California</div><div class="name-cn">Duckhorn 2022 – 美国纳帕谷</div></div><div class="item-price">179</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">DeLille Cellars D2 2020 – Columbia Valley, Washington</div><div class="name-cn">DeLille Cellars D2 2020 – 美国哥伦比亚河谷</div></div><div class="item-price">189</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Le Jardin 2017 – Pomerol AC, France</div><div class="name-cn">Le Jardin 2017 – 法国波美侯</div></div><div class="item-price">220</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Woodward Canyon 2020 – Walla Walla Valley, Washington</div><div class="name-cn">Woodward Canyon 2020 – 美国华拉华拉谷</div></div><div class="item-price">228</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Ashes and Diamonds Saffron Vineyard 2017, Mount Veeder – Napa Valley, California</div><div class="name-cn">Ashes and Diamonds Saffron Vineyard 2017 – 美国纳帕谷维德山</div></div><div class="item-price">265</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Château Rocheyron 2012 – Saint-Émilion Grand Cru AC, France</div><div class="name-cn">Château Rocheyron 2012 – 法国圣爱美隆特级庄</div></div><div class="item-price">425</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">ZINFANDEL & BLENDS <span class="cn">金粉黛及混酿</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Bedrock Wine Co. Old Vine 2020 – Sonoma Valley, California</div><div class="name-cn">Bedrock Wine Co. 老藤 2020 – 美国索诺玛谷</div></div><div class="item-price">125</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Caymus Vineyards 2021 – Napa Valley, California</div><div class="name-cn">CO Caymus Vineyards 2021 – 美国纳帕谷</div></div><div class="item-price">148</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Carlisle Bedrock Vineyard 2020 – Sonoma Valley, California</div><div class="name-cn">Carlisle Bedrock Vineyard 2020 – 美国索诺玛谷</div></div><div class="item-price">175</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Ridge Vineyards Lytton Springs 2020 – Dry Creek Valley, California</div><div class="name-cn">Ridge Vineyards Lytton Springs 2020 – 美国干溪谷</div></div><div class="item-price">188</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">CABERNET SAUVIGNON, FRANC & BLENDS <span class="cn">赤霞珠、品丽珠及混酿</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Rust Wine Co. 2023 – Golden Mile Bench, BC</div><div class="name-cn">Rust Wine Co. 2023 – 卑诗省黄金里程碑台地</div></div><div class="item-price">76</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Cannonball 2021 – California</div><div class="name-cn">Cannonball 2021 – 美国加州</div></div><div class="item-price">78</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Undurraga Terroir Hunter 2023, Pirque – Maipo Valley, Chile</div><div class="name-cn">Undurraga Terroir Hunter 2023 – 智利迈坡谷</div></div><div class="item-price">88</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Anthonij Rupert Optima 2021, Red Blend – Western Cape, South Africa</div><div class="name-cn">Anthonij Rupert Optima 2021, 红混酿 – 南非西开普</div></div><div class="item-price">95</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Poplar Grove 2020, Cabernet Franc – Okanagan Valley, BC</div><div class="name-cn">Poplar Grove 2020, 品丽珠 – 卑诗省欧肯那根谷</div></div><div class="item-price">95</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">L'Ecole No. 41 2021 – Columbia Valley, Washington</div><div class="name-cn">L'Ecole No. 41 2021 – 美国哥伦比亚河谷</div></div><div class="item-price">120</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Fairview Cellars Premier Series 2020 – Oliver, BC</div><div class="name-cn">CO Fairview Cellars Premier Series 2020 – 卑诗省奥利弗</div></div><div class="item-price">140</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Black Hills Nota Bene 2022 – Okanagan Valley, BC</div><div class="name-cn">Black Hills Nota Bene 2022 – 卑诗省欧肯那根谷</div></div><div class="item-price">155</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Chateau Durfort Vivens 2020 – Margaux AC, France</div><div class="name-cn">Chateau Durfort Vivens 2020 – 法国玛歌</div></div><div class="item-price">175</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Mission Hill Compendium 2020 – Okanagan Valley, BC</div><div class="name-cn">Mission Hill Compendium 2020 – 卑诗省欧肯那根谷</div></div><div class="item-price">175</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Jackson Estate Hawkeye Mountain 2017 – Alexander Valley, California</div><div class="name-cn">Jackson Estate Hawkeye Mountain 2017 – 美国亚历山大谷</div></div><div class="item-price">178</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Undurraga Altazor 2017 – Maipo Valley DO, Chile</div><div class="name-cn">Undurraga Altazor 2017 – 智利迈坡谷</div></div><div class="item-price">180</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Painted Rock Red Icon 2021 – Okanagan Valley, BC</div><div class="name-cn">Painted Rock Red Icon 2021 – 卑诗省欧肯那根谷</div></div><div class="item-price">185</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Freemark Abbey 2019 – Napa Valley, California</div><div class="name-cn">CO Freemark Abbey 2019 – 美国纳帕谷</div></div><div class="item-price">220</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Schrader Double Diamond 2021, Oakville – Napa Valley, California</div><div class="name-cn">Schrader Double Diamond 2021 – 美国纳帕谷奥克维尔</div></div><div class="item-price">298</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Napanook 2019 – Napa Valley, California</div><div class="name-cn">Napanook 2019 – 美国纳帕谷</div></div><div class="item-price">335</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Château Latour 2016 – Pauillac AC, France</div><div class="name-cn">Château Latour 2016 – 法国波亚克</div></div><div class="item-price">360</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Mt. Brave 2018, Mount Veeder – Napa Valley, California</div><div class="name-cn">Mt. Brave 2018, 维德山 – 美国纳帕谷</div></div><div class="item-price">420</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Woodward Canyon Old Vines 2020 – Washington State</div><div class="name-cn">Woodward Canyon Old Vines 2020 – 美国华盛顿州</div></div><div class="item-price">425</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Lewis Cellars 2019 – Napa Valley, California</div><div class="name-cn">Lewis Cellars 2019 – 美国纳帕谷</div></div><div class="item-price">480</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Kathryn Hall 2017 – Napa Valley, California</div><div class="name-cn">Kathryn Hall 2017 – 美国纳帕谷</div></div><div class="item-price">498</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Dunn Vineyards 2014, Howell Mountain – Napa Valley, California</div><div class="name-cn">Dunn Vineyards 2014, 豪威尔山 – 美国纳帕谷</div></div><div class="item-price">695</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Stag's Leap Wine Cellars SLV 2018 – Napa Valley, California</div><div class="name-cn">Stag's Leap Wine Cellars SLV 2018 – 美国纳帕谷</div></div><div class="item-price">775</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Chateau Léoville-Poyferre 2005 – Saint-Julien AC, France</div><div class="name-cn">Chateau Léoville-Poyferre 2005 – 法国圣朱利安</div></div><div class="item-price">795</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Signorello Estate 2016 – Napa Valley, California 1.5L</div><div class="name-cn">Signorello Estate 2016 – 美国纳帕谷 1.5L</div></div><div class="item-price">850</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Staglin Family Vineyards Estate 2019, Rutherford – Napa Valley, California</div><div class="name-cn">Staglin Family Vineyards Estate 2019 – 美国纳帕谷卢瑟福</div></div><div class="item-price">1000</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">ALTERNATIVE REDS <span class="cn">特色红葡萄酒</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Finca Decero Remolinos Vineyard 2021, Malbec – Mendoza, Argentina</div><div class="name-cn">Finca Decero Remolinos Vineyard 2021, 马尔贝克 – 阿根廷门多萨</div></div><div class="item-price">64</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Lopez de Haro Reserva 2018 – Rioja DOC, Spain</div><div class="name-cn">Lopez de Haro Reserva 2018 – 西班牙里奥哈</div></div><div class="item-price">68</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Losada 2019, Mencia – Bierzo DO, Spain</div><div class="name-cn">Losada 2019, 门西亚 – 西班牙比埃尔索</div></div><div class="item-price">80</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Alvaro Palacios Camins del Priorat 2020 – Priorat DOQ, Spain</div><div class="name-cn">Alvaro Palacios Camins del Priorat 2020 – 西班牙普里奥拉托</div></div><div class="item-price">128</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Painted Rock 2020, Malbec – Okanagan Valley, BC</div><div class="name-cn">Painted Rock 2020, 马尔贝克 – 卑诗省欧肯那根谷</div></div><div class="item-price">152</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Luis Pato Vinha Barrosa 2017, Baga – Bairrada DOC, Portugal</div><div class="name-cn">Luis Pato Vinha Barrosa 2017, 巴加 – 葡萄牙拜拉达</div></div><div class="item-price">158</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Dominio de Pingus PSI 2021 – Ribera del Duero DO, Spain</div><div class="name-cn">Dominio de Pingus PSI 2021 – 西班牙杜埃罗河岸</div></div><div class="item-price">165</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Chateau de Pibarnon 2018 – Bandol AC, France</div><div class="name-cn">Chateau de Pibarnon 2018 – 法国邦多勒</div></div><div class="item-price">220</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Alvaro Palacios Finca Dofi 2018 – Priorat DOC, Spain</div><div class="name-cn">Alvaro Palacios Finca Dofi 2018 – 西班牙普里奥拉托</div></div><div class="item-price">265</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">La Rioja Alta 904 Gran Reserva 2015 – Rioja DOC, Spain</div><div class="name-cn">La Rioja Alta 904 Gran Reserva 2015 – 西班牙里奥哈</div></div><div class="item-price">325</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Colomé Estate Authéntico 2018, Malbec – Salta, Argentina 1.5L</div><div class="name-cn">Colomé Estate Authéntico 2018, 马尔贝克 – 阿根廷萨尔塔 1.5L</div></div><div class="item-price">348</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Descendientes de J. Palacios Las Lamas 2017, Mencia – Bierzo DO, Spain</div><div class="name-cn">Descendientes de J. Palacios Las Lamas 2017, 门西亚 – 西班牙比埃尔索</div></div><div class="item-price">365</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Alvaro Palacios Quiñón de Valmira 2017, Garnacha – Rioja DOC, Spain</div><div class="name-cn">Alvaro Palacios Quiñón de Valmira 2017, 歌海娜 – 西班牙里奥哈</div></div><div class="item-price">950</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">ITALIAN REDS <span class="cn">意大利红葡萄酒</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Masi Campofiorin 2020 Rosso del Veronese IGT – Veneto 375mL</div><div class="name-cn">Masi Campofiorin 2020 – 意大利威尼托 375mL</div></div><div class="item-price">40</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Allegrini 2024 – Valpolicella DOC</div><div class="name-cn">Allegrini 2024 – 意大利瓦尔波利切拉</div></div><div class="item-price">65</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">G.D. Vajra Rosso 2022 – Langhe DOC, Italy</div><div class="name-cn">G.D. Vajra Rosso 2022 – 意大利朗格</div></div><div class="item-price">72</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">La Valentina 2020 – Montepulciano d'Abruzzo DOC</div><div class="name-cn">La Valentina 2020 – 意大利蒙特普尔恰诺</div></div><div class="item-price">78</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Tommasi Ripasso 2021 – Valpolicella Superiore DOC</div><div class="name-cn">Tommasi Ripasso 2021 – 意大利上等瓦尔波利切拉</div></div><div class="item-price">95</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Canalicchio di Sopra 2019 – Rosso di Montalcino DOC</div><div class="name-cn">Canalicchio di Sopra 2019 – 意大利蒙塔尔奇诺红</div></div><div class="item-price">110</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Masseria Surani Dionysos 2019 – Primitivo di Manduria DOC</div><div class="name-cn">Masseria Surani Dionysos 2019 – 意大利曼杜里亚普里米蒂沃</div></div><div class="item-price">115</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pio Cesare 2021 – Barbera d'Alba DOC</div><div class="name-cn">Pio Cesare 2021 – 意大利阿尔巴巴贝拉</div></div><div class="item-price">115</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Spinelli Tolos Riserva 2018, Montepulciano d'Abruzzo DOC</div><div class="name-cn">Spinelli Tolos Riserva 2018 – 意大利蒙特普尔恰诺</div></div><div class="item-price">120</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Castellare Riserva 2022 – Chianti Classico DOCG</div><div class="name-cn">Castellare Riserva 2022 – 意大利经典奇扬提</div></div><div class="item-price">130</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Schiopetto Rivarossa 2018 – Venezia Giulia IGT</div><div class="name-cn">Schiopetto Rivarossa 2018 – 意大利威尼斯 朱利亚</div></div><div class="item-price">140</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Marziano Abbona Papà Celso 2022, Dolcetto – Dogliani DOCG</div><div class="name-cn">Marziano Abbona Papà Celso 2022, 多切托 – 意大利多利亚尼</div></div><div class="item-price">142</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">D'Angelo Caselle 2016 – Aglianico del Vulture DOC</div><div class="name-cn">D'Angelo Caselle 2016 – 意大利阿利亚尼科</div></div><div class="item-price">145</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">San Giusto a Rentennano Riserva le Baròncole 2020 – Chianti Classico DOCG</div><div class="name-cn">San Giusto a Rentennano Riserva le Baròncole 2020 – 意大利经典奇扬提</div></div><div class="item-price">165</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Cascina Penna-Currado Carrà 2022 – Barbera d'Alba DOC</div><div class="name-cn">Cascina Penna-Currado Carrà 2022 – 意大利阿尔巴巴贝拉</div></div><div class="item-price">170</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Aia Vecchia Sor Ugo 2022 – Bolgheri Superiore DOC</div><div class="name-cn">Aia Vecchia Sor Ugo 2022 – 意大利宝格利上等</div></div><div class="item-price">175</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Castello Monsanto Nemo 2018, Cabernet Sauvignon – Tuscany IGT</div><div class="name-cn">Castello Monsanto Nemo 2018, 赤霞珠 – 意大利托斯卡纳</div></div><div class="item-price">190</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Castello di Bossi Girolamo 2020, Merlot – Tuscany IGT</div><div class="name-cn">Castello di Bossi Girolamo 2020, 梅洛 – 意大利托斯卡纳</div></div><div class="item-price">195</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Benanti Contrada Dafara Galuzzo 2021, Nerello Mascalese – Etna Rosso DOC</div><div class="name-cn">Benanti Contrada Dafara Galuzzo 2021, 内雷洛马斯卡雷塞 – 意大利埃特纳</div></div><div class="item-price">210</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Castiglion del Bosco 2019 – Brunello di Montalcino DOCG</div><div class="name-cn">CO Castiglion del Bosco 2019 – 意大利布鲁内洛蒙塔尔奇诺</div></div><div class="item-price">240</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">La Gerla 2016 – Brunello di Montalcino DOCG</div><div class="name-cn">La Gerla 2016 – 意大利布鲁内洛蒙塔尔奇诺</div></div><div class="item-price">268</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Elio Grasso Ginestra Casa Mate 2018 – Barolo DOCG</div><div class="name-cn">Elio Grasso Ginestra Casa Mate 2018 – 意大利巴罗洛</div></div><div class="item-price">360</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Bibi Graetz Testamatta 2019 – Tuscany IGT</div><div class="name-cn">Bibi Graetz Testamatta 2019 – 意大利托斯卡纳</div></div><div class="item-price">425</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Dal Forno Romano Monte Lodoletta 2015 – Valpolicella Superiore DOC</div><div class="name-cn">Dal Forno Romano Monte Lodoletta 2015 – 意大利上等瓦尔波利切拉</div></div><div class="item-price">450</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Bruno Rocca Currà Riserva 2014 – Barbaresco DOCG</div><div class="name-cn">Bruno Rocca Currà Riserva 2014 – 意大利巴巴莱斯科</div></div><div class="item-price">549</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Vietti Monvigliero 2018 – Barolo DOCG</div><div class="name-cn">Vietti Monvigliero 2018 – 意大利巴罗洛</div></div><div class="item-price">735</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Vietti Roncaglie Masseria 2018 – Barbaresco DOCG 1.5L</div><div class="name-cn">Vietti Roncaglie Masseria 2018 – 意大利巴巴莱斯科 1.5L</div></div><div class="item-price">875</div></div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">SHIRAZ, SYRAH & RHONE VARIETALS <span class="cn">西拉、设拉子及罗纳河谷品种</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Blasted Church Vineyards 2022, Syrah – Okanagan Valley, BC</div><div class="name-cn">Blasted Church Vineyards 2022, 西拉 – 卑诗省欧肯那根谷</div></div><div class="item-price">72</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pierre-Henri Morel 2020 – Vacqueras AOP, France</div><div class="name-cn">Pierre-Henri Morel 2020 – 法国瓦格拉斯</div></div><div class="item-price">99</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Vanessa Vineyard 2020, Syrah – Similkameen Valley, BC</div><div class="name-cn">Vanessa Vineyard 2020, 西拉 – 卑诗省西米尔卡米恩谷</div></div><div class="item-price">120</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Jaboulet Nouvelère 2015, Crozes-Hermitage AOP, France</div><div class="name-cn">Domaine Jaboulet Nouvelère 2015, 克罗兹-埃尔米塔日 – 法国</div></div><div class="item-price">120</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Domaine Barge Clos de la Ribaudy 2021 – Saint-Joseph AC, Rhone Valley, France</div><div class="name-cn">Domaine Barge Clos de la Ribaudy 2021 – 法国圣约瑟夫</div></div><div class="item-price">170</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Pierre Gaillard Esprit de Blonde 2019, Côte Rôtie – Rhone Valley, France</div><div class="name-cn">Pierre Gaillard Esprit de Blonde 2019, 罗第丘 – 法国罗纳河谷</div></div><div class="item-price">325</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Shafer Relentless 2018, Syrah – Napa Valley, California</div><div class="name-cn">Shafer Relentless 2018, 西拉 – 美国纳帕谷</div></div><div class="item-price">395</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">Penfold's RWT Bin 798 2018, Shiraz – Barossa Valley, Australia</div><div class="name-cn">Penfold's RWT Bin 798 2018, 设拉子 – 澳大利亚巴罗萨谷</div></div><div class="item-price">479</div></div>
+                </div>
+
+                <!-- Section: BY THE GLASS & SOMMELIER SELECTIONS -->
+                <h3 class="wine-section-title fade-in-up mt-5">BY THE GLASS & SOMMELIER SELECTIONS <span class="cn">杯卖酒及侍酒师精选</span></h3>
+                <p class="fade-in-up" style="text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1.5rem;">Vintage and Selection Subject to Change <span class="cn">年份和精选酒款可能会有所变动</span></p>
+
+                <h4 class="wine-sub-title fade-in-up">SPARKLING & CHAMPAGNE <span class="cn">起泡酒及香槟</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Lamarca NV, Prosecco DOC – Veneto, Italy</div>
+                            <div class="name-cn">Lamarca NV, 普罗塞克 – 意大利威尼托</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>5oz</span><span>14</span></div>
+                            <div class="price-col"><span>Btl</span><span>68</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Unsworth Charme de L'Ile NV, Rosé – Cowichan Valley, BC</div>
+                            <div class="name-cn">Unsworth Charme de L'Ile NV, 桃红起泡 – 卑诗省考伊恒谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>5oz</span><span>15</span></div>
+                            <div class="price-col"><span>Btl</span><span>68</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Piper Heidsieck NV, Brut – Reims, France</div>
+                            <div class="name-cn">Piper Heidsieck NV, 极干 – 法国兰斯</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>5oz</span><span>35</span></div>
+                            <div class="price-col"><span>Btl</span><span>160</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">WHITE <span class="cn">白葡萄酒</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Joe Fortes 2024, Chardonnay/Chenin Blanc – Okanagan Valley, BC</div>
+                            <div class="name-cn">Joe Fortes 2024, 霞多丽/白诗南混酿 – 卑诗省欧肯那根谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>12</span></div>
+                            <div class="price-col"><span>9oz</span><span>18</span></div>
+                            <div class="price-col"><span>Btl</span><span>50</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">ViBC Gray Monk 2024, Pinot Gris – Okanagan Valley, BC</div>
+                            <div class="name-cn">ViBC Gray Monk 2024, 灰皮诺 – 卑诗省欧肯那根谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>13.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>20</span></div>
+                            <div class="price-col"><span>Btl</span><span>56</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Raimat Saira 2024, Albariño – Costers del Segre DO, Spain</div>
+                            <div class="name-cn">Raimat Saira 2024, 阿尔巴利诺 – 西班牙科斯特斯德尔塞格雷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>14.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>21</span></div>
+                            <div class="price-col"><span>Btl</span><span>60</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Whitehaven 2024, Sauvignon Blanc – Marlborough, New Zealand</div>
+                            <div class="name-cn">Whitehaven 2024, 长相思 – 新西兰马尔堡</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>15.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>23</span></div>
+                            <div class="price-col"><span>Btl</span><span>64</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Little Engine Silver 2023, Chardonnay – Okanagan Valley, BC</div>
+                            <div class="name-cn">Little Engine Silver 2023, 霞多丽 – 卑诗省欧肯那根谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>18</span></div>
+                            <div class="price-col"><span>9oz</span><span>26.5</span></div>
+                            <div class="price-col"><span>Btl</span><span>76</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">William Fevre 2024 – Petit Chablis AC, France</div>
+                            <div class="name-cn">William Fevre 2024 – 法国小夏布利</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>25.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>37.5</span></div>
+                            <div class="price-col"><span>Btl</span><span>105</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">ROSÉ <span class="cn">桃红轻酒</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Poplar Grove 2021 – Okanagan Valley, BC</div>
+                            <div class="name-cn">Poplar Grove 2021 – 卑诗省欧肯那根谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>14</span></div>
+                            <div class="price-col"><span>9oz</span><span>21</span></div>
+                            <div class="price-col"><span>Btl</span><span>58</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Prieuré de Montézargues 2023 – Tavel AC, France</div>
+                            <div class="name-cn">Prieuré de Montézargues 2023 – 法国塔维尔</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>21</span></div>
+                            <div class="price-col"><span>9oz</span><span>31</span></div>
+                            <div class="price-col"><span>Btl</span><span>88</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="wine-sub-title fade-in-up">RED <span class="cn">红葡萄酒</span></h4>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Joe Fortes 2022, Cabernet/Merlot – Okanagan Valley, BC</div>
+                            <div class="name-cn">Joe Fortes 2022, 赤霞珠/梅洛混酿 – 卑诗省欧肯那根谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>12</span></div>
+                            <div class="price-col"><span>9oz</span><span>18</span></div>
+                            <div class="price-col"><span>Btl</span><span>50</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Finca Decero Remolinos Vineyard 2021, Malbec – Mendoza, Argentina</div>
+                            <div class="name-cn">Finca Decero Remolinos Vineyard 2021, 马尔贝克 – 阿根廷门多萨</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>15.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>23</span></div>
+                            <div class="price-col"><span>Btl</span><span>64</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Allegrini 2024 – Valpolicella DOC, Italy</div>
+                            <div class="name-cn">Allegrini 2024 – 意大利瓦尔波利切拉</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>15.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>23</span></div>
+                            <div class="price-col"><span>Btl</span><span>65</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Cannonball 2021, Cabernet Sauvignon – California</div>
+                            <div class="name-cn">Cannonball 2021, 赤霞珠 – 美国加州</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>18.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>27.5</span></div>
+                            <div class="price-col"><span>Btl</span><span>78</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Stoller Family Estate 2021, Pinot Noir – Willamette Valley, Oregon</div>
+                            <div class="name-cn">Stoller Family Estate 2021, 黑皮诺 – 美国俄勒冈威拉米特谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>21</span></div>
+                            <div class="price-col"><span>9oz</span><span>31.5</span></div>
+                            <div class="price-col"><span>Btl</span><span>88</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">L'Ecole No. 41 2021, Cabernet Sauvignon – Columbia Valley, Washington</div>
+                            <div class="name-cn">L'Ecole No. 41 2021, 赤霞珠 – 美国哥伦比亚河谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>6oz</span><span>28.5</span></div>
+                            <div class="price-col"><span>9oz</span><span>42</span></div>
+                            <div class="price-col"><span>Btl</span><span>120</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section: CORAVIN -->
+                <h3 class="wine-section-title fade-in-up mt-5">PREMIUM SELECTIONS VIA CORAVIN <span class="cn">顶级臻选（使用卡拉文取酒器）</span></h3>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Domaine Weinbach Clos des Capuchins 2019, Pinot Gris – Alsace AC, France</div>
+                            <div class="name-cn">Domaine Weinbach Clos des Capuchins 2019, 灰皮诺 – 法国阿尔萨斯</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>3oz</span><span>17</span></div>
+                            <div class="price-col"><span>5oz</span><span>28</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Domaine J.A. Ferret 2021 – Pouilly-Fuissé AC, France</div>
+                            <div class="name-cn">Domaine J.A. Ferret 2021 – 法国普伊-富赛</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>3oz</span><span>19.5</span></div>
+                            <div class="price-col"><span>5oz</span><span>32</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Rombauer 2023, Chardonnay – Carneros, California</div>
+                            <div class="name-cn">Rombauer 2023, 霞多丽 – 美国卡内罗斯</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>3oz</span><span>21</span></div>
+                            <div class="price-col"><span>5oz</span><span>35</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">DeLille Cellars D2 2020 – Columbia Valley, Washington</div>
+                            <div class="name-cn">DeLille Cellars D2 2020 – 美国哥伦比亚河谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>3oz</span><span>23</span></div>
+                            <div class="price-col"><span>5oz</span><span>38</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">CO Freemark Abbey 2019, Cabernet Sauvignon – Napa Valley, California</div>
+                            <div class="name-cn">CO Freemark Abbey 2019, 赤霞珠 – 美国纳帕谷</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>3oz</span><span>26.5</span></div>
+                            <div class="price-col"><span>5oz</span><span>44</span></div>
+                        </div>
+                    </div>
+                    <div class="wine-item-header">
+                        <div class="wine-name">
+                            <div class="name-en">Castello di Bossi Girolamo 2020, Merlot – Tuscany IGT</div>
+                            <div class="name-cn">Castello di Bossi Girolamo 2020, 梅洛 – 意大利托斯卡纳</div>
+                        </div>
+                        <div class="multi-price">
+                            <div class="price-col"><span>3oz</span><span>23.5</span></div>
+                            <div class="price-col"><span>5oz</span><span>39</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section: FEATURE WINES -->
+                <h3 class="wine-section-title fade-in-up mt-5">FEATURE WINES <span class="cn">特色葡萄酒</span></h3>
+                <div class="wine-list fade-in-up">
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Little Engine Gold 2021, Chardonnay – Okanagan Valley, BC</div><div class="name-cn">CO Little Engine Gold 2021, 霞多丽 – 卑诗省欧肯那根谷</div></div><div class="item-price">140</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Louis Jadot Montée de Tonnerre 2020 – Chablis 1er Cru AC, France</div><div class="name-cn">CO Louis Jadot Montée de Tonnerre 2020 – 法国夏布利一级园</div></div><div class="item-price">220</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Fairview Cellars Premier Series 2020, Cabernet Sauvignon – Oliver, BC</div><div class="name-cn">CO Fairview Cellars Premier Series 2020, 赤霞珠 – 卑诗省奥利弗</div></div><div class="item-price">140</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Castiglion del Bosco 2019 – Brunello di Montalcino DOCG</div><div class="name-cn">CO Castiglion del Bosco 2019 – 意大利布鲁内洛蒙塔尔奇诺</div></div><div class="item-price">240</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Caymus Vineyards 2021, Zinfandel – Napa Valley, California</div><div class="name-cn">CO Caymus Vineyards 2021, 金粉黛 – 美国纳帕谷</div></div><div class="item-price">148</div></div>
+                    <div class="wine-item-header"><div class="wine-name"><div class="name-en">CO Freemark Abbey 2019, Cabernet Sauvignon – Napa Valley, California</div><div class="name-cn">CO Freemark Abbey 2019, 赤霞珠 – 美国纳帕谷</div></div><div class="item-price">220</div></div>
+                </div>
+
+                <!-- Memorial Box -->
+                <div class="policy-box fade-in-up memorial-box mt-5" style="border-color: var(--primary-color);">
+                    <h4 style="margin-bottom: 0;">THE MEMORIAL BOX <span class="cn" style="font-weight: normal; margin-left: 0.5rem;">纪念盒</span></h4>
+                    <div style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold; margin-top: 0.5rem;">350</div>
+                </div>
+
+                <div class="footer-spacer"></div>
+            </section>
+            
+            <!-- --- MENU 3: HAPPY HOUR --- -->
+            <section class="menu-page" id="menu-3">
+                <div class="category-header fade-in">
+                    <h2 class="cat-title-en">HAPPY HOUR</h2>
+                    <h3 class="cat-title-cn">欢乐时光</h3>
+                    <div class="subtitle" style="margin-top: 8px; font-size: 0.95rem; color: var(--accent-gold); letter-spacing: 2px;">
+                        3PM – 5PM DAILY <span class="cn" style="margin-left: 8px; font-size: 0.85rem; letter-spacing: normal;">每日下午 3时 至 5时</span>
+                    </div>
+                    <div class="divider"></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up">FOOD <span class="cn">食物</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Truffle Parmesan Fries</div><div class="name-cn">松露帕玛森薯条</div></div><div class="item-price">9</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Tiger Prawn Cocktail</div><div class="name-cn">特大虎虾鸡尾杯</div></div><div class="item-price">16</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Mini Lobster & Shrimp Roll</div><div class="name-cn">迷你龙虾虾仁卷</div></div><div class="item-price">13</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crab & Corn Fritters</div><div class="name-cn">蟹肉玉米炸饼</div></div><div class="item-price">12</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Cheeseburger Sliders</div><div class="name-cn">芝士汉堡小滑堡</div></div><div class="item-price">11</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crispy Calamari</div><div class="name-cn">脆炸鱿鱼圈</div></div><div class="item-price">11</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Coconut Prawns</div><div class="name-cn">椰香大虾</div></div><div class="item-price">13</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Steelhead Ceviche</div><div class="name-cn">钢头鳟鱼酸橘汁腌鱼</div></div><div class="item-price">14</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Miso Glazed Short Ribs</div><div class="name-cn">味噌焗牛小排</div></div><div class="item-price">15</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">CHILLED SEAFOOD <span class="cn">冷盘海鲜</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <div class="name-en">FRESH OYSTERS</div>
+                                <div class="name-cn">新鲜生蚝</div>
+                            </div>
+                            <div class="item-price">1.75 <span style="font-size: 0.8rem; color: var(--text-secondary); font-family: var(--font-body); font-weight: normal;">ea / 只</span></div>
+                        </div>
+                        <div class="item-desc">
+                            <div class="desc-en">classic cocktail sauce, lemon, fresh horseradish</div>
+                            <div class="desc-cn">经典鸡尾酱、柠檬、新鲜辣根</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <div class="name-en">JOE'S CHILLED SEAFOOD PLATTER</div>
+                                <div class="name-cn">乔氏冷盘海鲜拼盘</div>
+                            </div>
+                            <div class="item-price">46</div>
+                        </div>
+                        <div class="item-desc">
+                            <div class="desc-en">local oysters, marinated mussels and clams, prawns, albacore tuna crudo, scallop ceviche, albacore tuna poke</div>
+                            <div class="desc-cn">本地生蚝、腌贻贝与蛤蜊、大虾、长鳍金枪鱼刺身、扇贝酸橘汁腌贝、长鳍金枪鱼夏威夷拌饭</div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">DRINKS <span class="cn">饮品</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Sapporo Lager <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">16oz</span></div><div class="name-cn">三宝乐日本啤酒</div></div><div class="item-price">5</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Molson Canadian Lager <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">16oz</span></div><div class="name-cn">摩森加拿大拉格啤酒</div></div><div class="item-price">5</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Red Truck Amber Ale <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">16oz</span></div><div class="name-cn">红卡车琥珀爱尔啤酒</div></div><div class="item-price">5</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Guinness Stout <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">16oz</span></div><div class="name-cn">健力士世涛黑啤</div></div><div class="item-price">8</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Highballs <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">1oz</span></div><div class="name-cn">乔氏高球鸡尾酒</div></div><div class="item-price">6</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Bubbly <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">6oz</span></div><div class="name-cn">起泡酒</div></div><div class="item-price">7</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Greenhill Cider <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">355ml</span></div><div class="name-cn">绿山苹果酒</div></div><div class="item-price">7</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">St. Remy Sangria <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">5oz</span></div><div class="name-cn">St. Remy 桑格利亚</div></div><div class="item-price">9</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Beefeater Negroni <span style="font-size: 0.9rem; color: var(--text-secondary); margin-left:8px; text-transform:none;">2oz</span></div><div class="name-cn">必富达尼格罗尼</div></div><div class="item-price">9</div></div></div>
+                </div>
+
+                <div class="item-special fade-in-up mt-5" style="text-align: center;">
+                    <h4 class="name-en" style="font-size: 1.25rem; margin-bottom: 4px;">HAPPY HOUR WINE</h4>
+                    <h5 class="name-cn" style="font-size: 1rem; margin-bottom: 12px; font-weight: normal;">欢乐时光葡萄酒</h5>
+                    <div style="font-family: var(--font-body); color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 15px;">
+                        Red, White &amp; Rosé <span class="cn" style="font-family: var(--font-cn); color: rgba(255,255,255,0.6); margin-left: 6px; font-size: 0.85rem;">红葡萄酒、白葡萄酒及桃红葡萄酒</span>
+                    </div>
+                    <div class="multi-price" style="display: flex; justify-content: center; gap: 25px; margin-bottom: 15px;">
+                        <div class="price-col"><span>3oz</span><span>3</span></div>
+                        <div class="price-col"><span>6oz</span><span>6</span></div>
+                        <div class="price-col"><span>9oz</span><span>9</span></div>
+                    </div>
+                    <div style="font-family: var(--font-body); font-style: italic; color: var(--accent-gold); font-size: 0.85rem;">
+                        Ask your server for our selection <span class="cn" style="font-style: normal; font-family: var(--font-cn); margin-left: 6px;">请询问服务员当日酒款选择</span>
+                    </div>
+                </div>
+
+                <div class="policy-box fade-in-up mt-5" style="border-top-width: 4px;">
+                    <p class="desc-en" style="font-style: italic;">The consumption of raw oysters poses an increased risk of foodborne illness. A cooking step is needed to eliminate potential bacterial or viral contamination. Consuming raw or undercooked food may increase your risk of foodborne illness. — Vancouver Medical Health Officer</p>
+                    <p class="desc-cn" style="font-style: italic; margin-bottom: 0;">食用生蚝会增加感染食源性疾病的风险。需经烹饪步骤方可消除潜在的细菌或病毒污染。食用生食或未煮熟的食物可能增加食源性疾病的风险。——温哥华卫生官员</p>
+                </div>
+
+                <div class="story-box fade-in-up mt-5" style="padding: 25px 20px; border-top: 1px dashed var(--divider-color); border-bottom: 1px dashed var(--divider-color); margin-top: 40px;">
+                    <h4 class="cat-title-en" style="font-size: 1.25rem; text-align: center; margin-bottom: 4px;">A VANCOUVER LEGEND —<br>JOE FORTES</h4>
+                    <h5 class="cat-title-cn" style="text-align: center; margin-bottom: 20px; font-weight: normal; font-size: 1rem;">温哥华传奇人物 —— 乔·福蒂斯</h5>
+                    
+                    <p class="desc-en" style="text-align: justify; margin-bottom: 15px; color: var(--text-secondary); line-height: 1.6; font-size: 0.85rem;">Seraphim "Joe" Fortes was a former sailor, originally from Barbados and then Liverpool, and a legendary figure in the early history of Vancouver. After moving to the city in 1885, he worked as a bartender at the Sunnyside Hotel on Maple Tree Square in Gastown, then became a fixture at English Bay Beach, where he lived in a small cottage, acted as unofficial security guard, and taught hundreds of children how to swim. The city appointed the burly, friendly man, who had been a competitive swimmer in England, as its first official lifeguard at the turn of the twentieth century. When he died in 1922, Vancouver held the city's longest funeral procession for Joe. Even in the twenty-first century, Vancouverites remember him with a monument near the site of his home, a branch of the Vancouver Public Library, and our restaurant, named after him when we opened in 1985, one hundred years after he arrived in Canada.</p>
+                    
+                    <p class="desc-cn" style="text-align: justify; color: rgba(255,255,255,0.5); line-height: 1.7; font-size: 0.8rem;">塞拉菲姆·"乔"·福蒂斯曾是一名水手，原籍巴巴多斯，后旅居英国利物浦，是温哥华早期历史上的传奇人物。1885年移居温哥华后，他先在煤气镇枫树广场的桑尼赛德酒店担任调酒师，后来成为英吉利湾海滩的常驻人物——他在那里的一间小木屋居住，充当非官方的安全守护者，并教导数百名儿童学习游泳。这位曾在英国参加过竞技游泳比赛的壮实友善男子，于二十世纪初被市政府任命为温哥华首位官方救生员。1922年他离世时，温哥华为他举行了有史以来规模最大的送葬游行。时至今日，温哥华市民仍以多种方式纪念他：在其故居附近竖立纪念碑、设立温哥华公共图书馆分馆，以及我们这家以他命名的餐厅——1985年开业，恰恰是他抵达加拿大一百周年之际。</p>
+                </div>
+
+                <div class="footer-spacer"></div>
+            </section>
+            <!-- --- MENU 4: BRUNCH --- -->
+            <section class="menu-page" id="menu-4">
+                <div class="category-header fade-in">
+                    <h2 class="cat-title-en">BRUNCH</h2>
+                    <h3 class="cat-title-cn">周末早午餐</h3>
+                    <div class="subtitle" style="margin-top: 8px; font-size: 0.95rem; color: var(--accent-gold); letter-spacing: 2px;">
+                        Welcome to Brunch — Saturday &amp; Sunday <span class="cn" style="margin-left: 8px; font-size: 0.85rem; letter-spacing: normal;">欢迎光临 — 周六及周日</span>
+                    </div>
+                    <div class="divider"></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up">CHILLED <span class="cn">冷盘</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Classic Caesar</div><div class="name-cn">乔氏经典凯撒沙拉</div></div><div class="item-price">19</div></div><div class="item-desc"><div class="desc-en">crisp romaine, focaccia croutons, grana padano parmesan</div><div class="desc-cn">脆爽罗马生菜、佛卡夏面包丁、格拉纳帕达诺芝士</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Tomato &amp; Beet Salad</div><div class="name-cn">番茄甜菜沙拉</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">heirloom tomatoes, pickled golden beets, feta, cucumber, mint, white balsamic dressing</div><div class="desc-cn">传家宝番茄、腌渍金甜菜、菲达芝士、黄瓜、薄荷、白巴萨米克醋汁</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Beef Carpaccio</div><div class="name-cn">牛肉薄片生食</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">grainy mustard, roasted garlic, grana padano parmesan, crispy capers, herb crostinis</div><div class="desc-cn">粗粒芥末、烤大蒜、格拉纳帕达诺芝士、脆炸酸豆、香草烤面包片</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Tiger Prawn Cocktail</div><div class="name-cn">特大虎虾鸡尾杯</div></div><div class="item-price">30</div></div><div class="item-desc"><div class="desc-en">fresh horseradish, cocktail sauce</div><div class="desc-cn">新鲜辣根、鸡尾酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Steak Tartare</div><div class="name-cn">牛肉他他</div></div><div class="item-price">28</div></div><div class="item-desc"><div class="desc-en">hand chopped filet mignon, herb crostinis</div><div class="desc-cn">手切菲力牛肉、香草烤面包片</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">HOT <span class="cn">热食</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crispy Fried Local Oysters</div><div class="name-cn">脆炸本地生蚝</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">Joe's classic tartar sauce</div><div class="desc-cn">乔氏经典他他酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Oysters Rockefeller</div><div class="name-cn">洛克菲勒烤生蚝</div></div><div class="item-price">33</div></div><div class="item-desc"><div class="desc-en">local oysters, spinach, pernod, hollandaise</div><div class="desc-cn">本地生蚝、菠菜、法国茴香酒、荷兰酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crab Cake</div><div class="name-cn">蟹饼</div></div><div class="item-price">30</div></div><div class="item-desc"><div class="desc-en">pan fried, lemon-basil aïoli</div><div class="desc-cn">煎制、柠檬罗勒蒜泥蛋黄酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crispy Calamari</div><div class="name-cn">脆炸鱿鱼圈</div></div><div class="item-price">24</div></div><div class="item-desc"><div class="desc-en">chilis, sun-dried tomato aïoli</div><div class="desc-cn">辣椒、日晒番茄蒜泥蛋黄酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Mussels</div><div class="name-cn">乔氏青口贻贝</div></div><div class="item-price">32</div></div><div class="item-desc"><div class="desc-en">coconut milk, lemongrass, chipotle, cilantro, garlic focaccia</div><div class="desc-cn">椰奶、柠檬草、墨西哥烟椒、香菜、蒜香佛卡夏</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Cajun Crab &amp; Corn Fritters</div><div class="name-cn">卡真蟹肉玉米炸饼</div></div><div class="item-price">25</div></div><div class="item-desc"><div class="desc-en">old bay spice, roasted jalapeño aïoli</div><div class="desc-cn">老湾香料、烤哈拉贝纽辣椒蒜泥蛋黄酱</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SANDWICHES &amp; BENNY'S <span class="cn">三明治及班尼迪克蛋</span></h3>
+                <p class="fade-in-up" style="text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 20px;">
+                    All benny's are served with house made english muffins, poached eggs and hash browns.
+                    <br><span class="cn" style="color: rgba(255,255,255,0.4);">所有班尼迪克蛋均配自制英式松饼、水波蛋及炒薯饼。</span>
+                </p>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Lobster Benedict</div><div class="name-cn">龙虾班尼迪克</div></div><div class="item-price">35</div></div><div class="item-desc"><div class="desc-en">mushroom and brandy cream sauce, hollandaise</div><div class="desc-cn">蘑菇白兰地奶油酱、荷兰酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Signature Benedict</div><div class="name-cn">招牌班尼迪克</div></div><div class="item-price">28</div></div><div class="item-desc"><div class="desc-en">wild mushrooms, prosciutto, truffle sage hollandaise</div><div class="desc-cn">野生蘑菇、意式火腿、松露鼠尾草荷兰酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Classic Eggs Benedict</div><div class="name-cn">经典班尼迪克</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">smoked ham, hollandaise</div><div class="desc-cn">烟熏火腿、荷兰酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Turkey Clubhouse</div><div class="name-cn">乔氏火鸡总会三明治</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">cranberry aïoli, house baked bread, double smoked bacon, lettuce and tomato</div><div class="desc-cn">蔓越莓蒜泥蛋黄酱、自制面包、双重烟熏培根、生菜和番茄</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Lobster &amp; Shrimp Roll</div><div class="name-cn">龙虾鲜虾卷</div></div><div class="item-price">35</div></div><div class="item-desc"><div class="desc-en">house baked bread, classic remoulade, mixed greens</div><div class="desc-cn">自制面包、经典雷莫拉德酱、混合生菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Chop House Burger</div><div class="name-cn">乔氏扒房汉堡</div></div><div class="item-price">28</div></div><div class="item-desc"><div class="desc-en">cheddar cheese, double smoked bacon</div><div class="desc-cn">车打芝士、双重烟熏培根</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">LIQUID OPTIONS <span class="cn">特调饮品</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">All Shook Up <span style="font-size:0.8rem; color:var(--text-secondary); text-transform:none; margin-left:6px;">2oz</span></div><div class="name-cn">晃起来</div></div><div class="item-price">16</div></div><div class="item-desc"><div class="desc-en">Lemonhart Blackpool Spiced Rum, Cabot Trail Maple Cream, Kahlua, Chilled Espresso, Cinnamon Syrup</div><div class="desc-cn">朗哈特黑池香料朗姆酒、卡伯特山枫糖奶油、咖啡利口酒、冰镇浓缩咖啡、肉桂糖浆</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">First Light <span style="font-size:0.8rem; color:var(--text-secondary); text-transform:none; margin-left:6px;">3oz</span></div><div class="name-cn">初光</div></div><div class="item-price">18</div></div><div class="item-desc"><div class="desc-en">Ketel One Vodka, Sons of Vancouver Amaretto, Sparkling Wine, Saskatoon Berry Syrup, Fresh Lemon</div><div class="desc-cn">科特一号伏特加、温哥华之子杏仁利口酒、起泡酒、沙斯卡通浆果糖浆、新鲜柠檬</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Sunriser <span style="font-size:0.8rem; color:var(--text-secondary); text-transform:none; margin-left:6px;">1.5oz</span></div><div class="name-cn">日出</div></div><div class="item-price">18</div></div><div class="item-desc"><div class="desc-en">Ford's Gin, Tomato Juice, Joe's Lobster Oil, Worcestershire, Saffron Syrup, Fresh Lemon, Old Bay Spice</div><div class="desc-cn">福特金酒、番茄汁、乔氏龙虾油、喼汁、藏红花糖浆、新鲜柠檬、老湾香料</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SOUPS <span class="cn">汤品</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">New England Clam Chowder</div><div class="name-cn">新英格兰蛤蜊浓汤</div></div><div class="item-price">16</div></div><div class="item-desc"><div class="desc-en">cream, bacon, thyme</div><div class="desc-cn">奶油、培根、百里香</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Roasted Leek &amp; Tomato</div><div class="name-cn">烤韭葱番茄汤</div></div><div class="item-price">14</div></div><div class="item-desc"><div class="desc-en">crispy basil</div><div class="desc-cn">脆炸罗勒</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Lobster Bisque</div><div class="name-cn">龙虾浓汤</div></div><div class="item-price">20</div></div><div class="item-desc"><div class="desc-en">lobster meat, brandy, cream</div><div class="desc-cn">龙虾肉、白兰地、奶油</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SALADS <span class="cn">沙拉</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Dotty's Chopped Salad</div><div class="name-cn">多蒂碎沙拉</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">chicken, apple, pecans, dried cranberries, grapes, blue cheese</div><div class="desc-cn">鸡肉、苹果、山核桃、蔓越莓干、葡萄、蓝纹芝士</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Classic Brown Derby Cobb</div><div class="name-cn">经典布朗德比科布沙拉</div></div><div class="item-price">26</div></div><div class="item-desc"><div class="desc-en">chicken, blue cheese, bacon, tomato, egg, avocado</div><div class="desc-cn">鸡肉、蓝纹芝士、培根、番茄、鸡蛋、牛油果</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Iceberg Wedge</div><div class="name-cn">冰山楔形沙拉</div></div><div class="item-price">25</div></div><div class="item-desc"><div class="desc-en">diced tomato, double smoked bacon, blue cheese dressing</div><div class="desc-cn">番茄丁、双重烟熏培根、蓝纹芝士酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Seafood Caesar</div><div class="name-cn">乔氏海鲜凯撒沙拉</div></div><div class="item-price">36</div></div><div class="item-desc"><div class="desc-en">chilled marinated mussels and clams, grilled steelhead, prawns, crisp romaine, focaccia croutons, grana padano parmesan</div><div class="desc-cn">冷腌贻贝与蛤蜊、烤钢头鳟、大虾、脆爽罗马生菜、佛卡夏面包丁、格拉纳帕达诺芝士</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">FRESH OYSTERS <span class="cn">新鲜生蚝</span></h3>
+                <div class="fade-in-up" style="text-align:center; color: var(--text-secondary); margin-bottom: 25px;">
+                    <span style="font-family:var(--font-heading); color:var(--accent-gold); font-size:1.3rem;">4.35 </span> ea / 每只
+                    <p style="font-size: 0.85rem; margin-top: 5px;">Served icy cold on the half shell with classic cocktail sauce, spicy ponzu, mignonette, horseradish &amp; lemon.</p>
+                    <p class="cn" style="font-size: 0.8rem; margin-top: 2px; color:rgba(255,255,255,0.4);">带壳冰镇供应，配经典鸡尾酱、香辣柚子醋、米葱醋汁、辣根及柠檬。</p>
+                </div>
+                <div class="fade-in-up" style="display:flex; justify-content: space-around; gap: 10px;">
+                    <div style="flex: 1; text-align: center;">
+                        <h4 style="color:var(--accent-gold-light); font-family:var(--font-heading); margin-bottom: 12px; font-size: 1rem; letter-spacing: 1px;">WEST COAST <br><span class="cn" style="font-size:0.85rem; font-weight:normal; letter-spacing: normal;">西海岸品种</span></h4>
+                        <ul style="list-style:none; padding:0; color:var(--text-secondary); font-size:0.85rem; line-height: 2;">
+                            <li>Joe's Gold – Read Island</li>
+                            <li>Gem – Read Island</li>
+                            <li>Sawmill Bay – Read Island</li>
+                            <li>Kusshi – Baynes Sound</li>
+                        </ul>
+                    </div>
+                    <div style="width: 1px; background: var(--divider-color);"></div>
+                    <div style="flex: 1; text-align: center;">
+                        <h4 style="color:var(--accent-gold-light); font-family:var(--font-heading); margin-bottom: 12px; font-size: 1rem; letter-spacing: 1px;">EAST COAST <br><span class="cn" style="font-size:0.85rem; font-weight:normal; letter-spacing: normal;">东海岸品种</span></h4>
+                        <ul style="list-style:none; padding:0; color:var(--text-secondary); font-size:0.85rem; line-height: 2;">
+                            <li>Beau Soleil – NB</li>
+                            <li>Village Bay – NB</li>
+                            <li>Malpeque – PEI</li>
+                            <li>Shiny Sea – PEI</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">GRILLED FRESH FISH &amp; SHELLFISH <span class="cn">新鲜烤鱼及贝类</span></h3>
+                <p class="fade-in-up" style="text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 20px;">
+                    All fish are hand cut at Joe's and served with fresh vegetables &amp; roasted new crop potatoes. All shellfish are served with jasmine rice &amp; fresh vegetables.
+                    <br><span class="cn" style="color: rgba(255,255,255,0.4);">所有鱼类均在餐厅现切，配新鲜蔬菜及烤新鲜小土豆。所有贝类配茉莉香米及新鲜蔬菜。</span>
+                </p>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Grilled Duo of Fresh Fish <span style="text-transform:none; font-size:0.8rem; color:var(--text-secondary);">(two great varieties)</span></div><div class="name-cn">双拼新鲜烤鱼 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4);">(两种时令鱼类)</span></div></div><div class="item-price" style="font-size:0.95rem;">MP / 时价</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Nova Scotia Lobster <span style="text-transform:none; font-size:0.8rem; color:var(--text-secondary);">(1.5 lb)</span></div><div class="name-cn">新斯科舍龙虾 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4);">(1.5磅)</span></div></div><div class="item-price" style="font-size:0.95rem;">MP / 时价</div></div><div class="item-desc"><div class="desc-en">drawn butter</div><div class="desc-cn">配融化黄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Steelhead Trout</div><div class="name-cn">钢头鳟鱼</div></div><div class="item-price">41</div></div><div class="item-desc"><div class="desc-en">tomato, leek, herb butter</div><div class="desc-cn">番茄、韭葱、香草黄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Ling Cod</div><div class="name-cn">岩鳕</div></div><div class="item-price">44</div></div><div class="item-desc"><div class="desc-en">blackened, pico de gallo</div><div class="desc-cn">黑椒焦烤、墨西哥鲜莎莎酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Arctic Char</div><div class="name-cn">北极红点鲑</div></div><div class="item-price">44</div></div><div class="item-desc"><div class="desc-en">caramelized lemon, extra virgin olive oil</div><div class="desc-cn">焦糖柠檬、特级初榨橄榄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Spring Salmon</div><div class="name-cn">春季三文鱼</div></div><div class="item-price">48</div></div><div class="item-desc"><div class="desc-en">lemon beurre blanc</div><div class="desc-cn">柠檬白黄油酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Prawns</div><div class="name-cn">特大虾</div></div><div class="item-price">53</div></div><div class="item-desc"><div class="desc-en">parsley garlic butter</div><div class="desc-cn">欧芹蒜香黄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Scallops</div><div class="name-cn">特大扇贝</div></div><div class="item-price">65</div></div><div class="item-desc"><div class="desc-en">lemon beurre blanc</div><div class="desc-cn">柠檬白黄油酱</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">BRUNCH CLASSICS <span class="cn">早午餐经典</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Chicken &amp; Waffles</div><div class="name-cn">鸡肉华夫饼</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">buttermilk waffles, crispy coated chicken breast, maple brown butter, chili glaze</div><div class="desc-cn">酪乳华夫饼、脆皮鸡胸肉、枫糖焦化黄油、辣椒釉汁</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Breakfast</div><div class="name-cn">乔氏早餐</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">three eggs, farmer's sausage, bacon, hash browns, multigrain toast</div><div class="desc-cn">三只鸡蛋、农家香肠、培根、炒薯饼、多谷物吐司</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Steak &amp; Eggs</div><div class="name-cn">牛排配蛋</div></div><div class="item-price">40</div></div><div class="item-desc"><div class="desc-en">8oz sirloin steak, garlic focaccia, hash browns, béarnaise</div><div class="desc-cn">8盎司西冷牛排、蒜香佛卡夏、炒薯饼、伯纳西酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Fish &amp; Chips</div><div class="name-cn">炸鱼薯条</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">classic tartar sauce, coleslaw</div><div class="desc-cn">经典他他酱、凉拌卷心菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Salmon Cakes</div><div class="name-cn">三文鱼饼</div></div><div class="item-price">36</div></div><div class="item-desc"><div class="desc-en">wild sockeye salmon, roasted potatoes, tartar sauce, seasonal vegetables</div><div class="desc-cn">野生红鲑鱼、烤土豆、他他酱、时令蔬菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Avocado Toast</div><div class="name-cn">乔氏牛油果吐司</div></div><div class="item-price">32</div></div><div class="item-desc"><div class="desc-en">dungeness crab, soft scrambled eggs, toasted house baked bread, goat cheese, chives, mixed greens</div><div class="desc-cn">珍宝蟹肉、嫩炒蛋、自制烤面包、羊奶芝士、细香葱、混合生菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Poké Bowl</div><div class="name-cn">夏威夷拌饭碗</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">albacore tuna, jasmine rice, mango, avocado, edamame, pickled onion, miso aïoli, tempura crisps</div><div class="desc-cn">长鳍金枪鱼、茉莉香米、芒果、牛油果、毛豆、腌洋葱、味噌蒜泥蛋黄酱、天妇罗脆片</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Bananas Foster French Toast</div><div class="name-cn">香蕉福斯特法式吐司</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">house baked milk bread, bananas, rum caramel, pecan crunch, mascarpone vanilla cream</div><div class="desc-cn">自制牛奶面包、香蕉、朗姆焦糖、山核桃脆、马斯卡彭香草奶油</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">EXTRAS <span class="cn">配菜</span></h3>
+                <div class="menu-items-list fade-in-up" style="gap: 15px;">
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">French Fries</div><div class="name-cn" style="font-size:0.9rem;">炸薯条</div></div><div class="item-price" style="font-size:1rem;">14</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Truffle Parmesan Fries</div><div class="name-cn" style="font-size:0.9rem;">松露帕玛森薯条</div></div><div class="item-price" style="font-size:1rem;">17</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Sweet Potato Fries</div><div class="name-cn" style="font-size:0.9rem;">甜薯条</div></div><div class="item-price" style="font-size:1rem;">15</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Sautéed Mushrooms</div><div class="name-cn" style="font-size:0.9rem;">炒蘑菇</div></div><div class="item-price" style="font-size:1rem;">16</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Macaroni &amp; Cheese</div><div class="name-cn" style="font-size:0.9rem;">芝士通心粉</div></div><div class="item-price" style="font-size:1rem;">18</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Hollandaise Sauce</div><div class="name-cn" style="font-size:0.9rem;">荷兰酱</div></div><div class="item-price" style="font-size:1rem;">6</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Sliced Bacon</div><div class="name-cn" style="font-size:0.9rem;">切片培根</div></div><div class="item-price" style="font-size:1rem;">7</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Multigrain Toast</div><div class="name-cn" style="font-size:0.9rem;">多谷物吐司</div></div><div class="item-price" style="font-size:1rem;">4</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Grilled Farmer's Sausage</div><div class="name-cn" style="font-size:0.9rem;">烤农家香肠</div></div><div class="item-price" style="font-size:1rem;">8</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Jumbo Tiger Prawns</div><div class="name-cn" style="font-size:0.9rem;">特大虎虾</div></div><div class="item-price" style="font-size:1rem;">32</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Jumbo Scallops</div><div class="name-cn" style="font-size:0.9rem;">特大扇贝</div></div><div class="item-price" style="font-size:1rem;">33</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Half Lobster</div><div class="name-cn" style="font-size:0.9rem;">半只龙虾</div></div><div class="item-price" style="font-size:1rem;">49</div></div></div>
+                </div>
+
+                <div class="item-special fade-in-up mt-5">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">JOE'S SEAFOOD TOWER ON ICE</h3>
+                            <h4 class="name-cn">乔氏冰镇海鲜塔</h4>
+                        </div>
+                        <div class="item-price">165</div>
+                    </div>
+                    <div class="item-desc">
+                        <p class="desc-en">chilled Atlantic lobster, local oysters, marinated clams and mussels, scallop ceviche, albacore tuna crudo, chilled jumbo prawns</p>
+                        <p class="desc-cn">冷藏大西洋龙虾、本地生蚝、腌贻贝与蛤蜊、扇贝酸橘汁腌贝、长鳍金枪鱼刺身、冷藏特大虾</p>
+                    </div>
+                </div>
+
+                <div class="item-special fade-in-up">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">JOE'S COFFEE CAKE</h3>
+                            <h4 class="name-cn">乔氏咖啡蛋糕</h4>
+                        </div>
+                        <div class="item-price">8</div>
+                    </div>
+                    <div class="item-desc">
+                        <p class="desc-en">Start your brunch off right with our house made coffee cake served with a mascarpone honey cream.</p>
+                        <p class="desc-cn">以自制咖啡蛋糕开启美好早午餐，配马斯卡彭蜂蜜奶油。</p>
+                        <p style="font-size: 0.8rem; font-style: italic; color: var(--accent-gold); margin-top: 8px;">*Bread Service Available Upon Request <span class="cn" style="font-style:normal;">*面包服务可按需提供</span></p>
+                    </div>
+                </div>
+
+                <div class="item-special fade-in-up">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">LOBSTER OIL</h3>
+                            <h4 class="name-cn">龙虾油</h4>
+                        </div>
+                        <div class="item-price">37</div>
+                    </div>
+                    <div class="item-desc">
+                        <p class="desc-en">Enhance your dishes at home with the delicate and rich flavours of Joe's Lobster Oil. (375ml)</p>
+                        <p class="desc-cn">在家中用乔氏龙虾油（375ml）为您的菜肴增添细腻浓郁的风味。</p>
+                    </div>
+                </div>
+
+                <div class="policy-box fade-in-up mt-5">
+                    <p class="desc-en" style="font-style: italic; text-align: center;">Joe Fortes is a proud partner of Ocean Wise and is committed to sustainable seafood options that support healthy oceans.</p>
+                    <p class="desc-cn" style="font-style: italic; text-align: center; margin-bottom: 20px;">乔·福蒂斯餐厅是 Ocean Wise 的骄傲合作伙伴，致力于提供支持海洋可持续发展的海鲜选择。</p>
+                    
+                    <p class="desc-en" style="font-style: italic; font-size: 0.8rem;">The consumption of raw oysters poses an increased risk of foodborne illness. A cooking step is needed to eliminate potential bacterial or viral contamination. Consuming raw or undercooked food may increase your risk of foodborne illness. — Vancouver Medical Health Officer</p>
+                    <p class="desc-cn" style="font-style: italic; font-size: 0.75rem; margin-bottom: 0;">食用生蚝会增加感染食源性疾病的风险，需经烹饪方可消除潜在细菌或病毒污染。食用生食或未熟食物可能增加患病风险。——温哥华卫生官员</p>
+                </div>
+
+                <div class="fade-in-up mt-5" style="text-align: center; color: var(--text-secondary); padding: 20px 0; border-top: 1px dashed var(--divider-color);">
+                    <p style="font-family: var(--font-heading); color: var(--accent-gold); font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 4px;">Culinary Director: Wayne Sych | Executive Chef: Ryan Green | Executive Sous Chef: Jamie Ristau</p>
+                    <p class="cn" style="font-family: var(--font-cn); font-size: 0.8rem; margin-bottom: 10px; color: rgba(255,255,255,0.4);">烹饪总监：Wayne Sych | 行政主厨：Ryan Green | 行政副厨：Jamie Ristau</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">October 2025 <span class="cn" style="font-style: normal; margin-left:8px;">2025年10月</span></p>
+                </div>
+
+                <div class="footer-spacer"></div>
+            </section>
+            <!-- --- MENU 5: LUNCH --- -->
+            <section class="menu-page" id="menu-5">
+                <div class="category-header fade-in">
+                    <h2 class="cat-title-en">LUNCH</h2>
+                    <h3 class="cat-title-cn">午餐</h3>
+                    <div class="subtitle" style="margin-top: 8px; font-size: 0.95rem; color: var(--accent-gold); letter-spacing: 2px;">
+                        Welcome to Lunch — 11:00 to 4:00 <span class="cn" style="margin-left: 8px; font-size: 0.85rem; letter-spacing: normal;">欢迎光临 — 上午11时至下午4时</span>
+                    </div>
+                    <div class="divider"></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up">CHILLED <span class="cn">冷盘</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Classic Caesar</div><div class="name-cn">乔氏经典凯撒沙拉</div></div><div class="item-price">19</div></div><div class="item-desc"><div class="desc-en">crisp romaine, focaccia croutons, grana padano parmesan</div><div class="desc-cn">脆爽罗马生菜、佛卡夏面包丁、格拉纳帕达诺芝士</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Tomato &amp; Beet Salad</div><div class="name-cn">番茄甜菜沙拉</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">heirloom tomatoes, pickled golden beets, feta, cucumber, mint, white balsamic dressing</div><div class="desc-cn">传家宝番茄、腌渍金甜菜、菲达芝士、黄瓜、薄荷、白巴萨米克醋汁</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Beef Carpaccio</div><div class="name-cn">牛肉薄片生食</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">grainy mustard, roasted garlic, grana padano parmesan, crispy capers, herb crostinis</div><div class="desc-cn">粗粒芥末、烤大蒜、格拉纳帕达诺芝士、脆炸酸豆、香草烤面包片</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Tiger Prawn Cocktail</div><div class="name-cn">特大虎虾鸡尾杯</div></div><div class="item-price">30</div></div><div class="item-desc"><div class="desc-en">fresh horseradish, cocktail sauce</div><div class="desc-cn">新鲜辣根、鸡尾酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Steak Tartare</div><div class="name-cn">牛肉他他</div></div><div class="item-price">28</div></div><div class="item-desc"><div class="desc-en">hand chopped filet mignon, herb crostinis</div><div class="desc-cn">手切菲力牛肉、香草烤面包片</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">HOT <span class="cn">热食</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crispy Fried Local Oysters</div><div class="name-cn">脆炸本地生蚝</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">Joe's classic tartar sauce</div><div class="desc-cn">乔氏经典他他酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Oysters Rockefeller</div><div class="name-cn">洛克菲勒烤生蚝</div></div><div class="item-price">33</div></div><div class="item-desc"><div class="desc-en">local oysters, spinach, pernod, hollandaise</div><div class="desc-cn">本地生蚝、菠菜、法国茴香酒、荷兰酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crab Cake</div><div class="name-cn">蟹饼</div></div><div class="item-price">30</div></div><div class="item-desc"><div class="desc-en">pan fried, lemon-basil aïoli</div><div class="desc-cn">煎制、柠檬罗勒蒜泥蛋黄酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crispy Calamari</div><div class="name-cn">脆炸鱿鱼圈</div></div><div class="item-price">24</div></div><div class="item-desc"><div class="desc-en">chilis, sun-dried tomato aïoli</div><div class="desc-cn">辣椒、日晒番茄蒜泥蛋黄酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Cajun Crab &amp; Corn Fritters</div><div class="name-cn">卡真蟹肉玉米炸饼</div></div><div class="item-price">25</div></div><div class="item-desc"><div class="desc-en">old bay spice, roasted jalapeño aïoli</div><div class="desc-cn">老湾香料、烤哈拉贝纽辣椒蒜泥蛋黄酱</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SANDWICHES <span class="cn">三明治</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Chop House Burger</div><div class="name-cn">乔氏扒房汉堡</div></div><div class="item-price">28</div></div><div class="item-desc"><div class="desc-en">cheddar cheese, double smoked bacon</div><div class="desc-cn">车打芝士、双重烟熏培根</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Lobster &amp; Shrimp Roll</div><div class="name-cn">龙虾鲜虾卷</div></div><div class="item-price">35</div></div><div class="item-desc"><div class="desc-en">house baked bread, classic remoulade, mixed greens</div><div class="desc-cn">自制面包、经典雷莫拉德酱、混合生菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Open Face Steak Sandwich</div><div class="name-cn">开放式牛排三明治</div></div><div class="item-price">40</div></div><div class="item-desc"><div class="desc-en">8oz sirloin steak, cabernet jus, herb focaccia, onion rings, mixed greens</div><div class="desc-cn">8盎司西冷牛排、赤霞珠肉汁、香草佛卡夏、洋葱圈、混合生菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Hot Chicken Sandwich</div><div class="name-cn">热辣鸡肉三明治</div></div><div class="item-price">25</div></div><div class="item-desc"><div class="desc-en">crispy chicken breast, house made pickles, chili oil, pickled onions, coleslaw</div><div class="desc-cn">脆炸鸡胸肉、自制腌菜、辣椒油、腌洋葱、凉拌卷心菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Turkey Clubhouse</div><div class="name-cn">乔氏火鸡总会三明治</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">cranberry aïoli, house baked bread, double smoked bacon, lettuce, tomato</div><div class="desc-cn">蔓越莓蒜泥蛋黄酱、自制面包、双重烟熏培根、生菜、番茄</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">JOE'S CLASSICS <span class="cn">乔氏经典</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Battered Baja Fish Tacos</div><div class="name-cn">巴哈脆浆炸鱼玉米饼</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">chipotle aïoli, housemade guacamole, sour cream, pico de gallo</div><div class="desc-cn">墨西哥烟椒蒜泥蛋黄酱、自制鳄梨酱、酸奶油、墨西哥鲜莎莎酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Salmon Cakes</div><div class="name-cn">三文鱼饼</div></div><div class="item-price">36</div></div><div class="item-desc"><div class="desc-en">wild sockeye salmon, buttermilk mashed potatoes, seasonal vegetables, tartar sauce</div><div class="desc-cn">野生红鲑鱼、酪乳薯蓉、时令蔬菜、他他酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Fish &amp; Chips</div><div class="name-cn">炸鱼薯条</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">classic tartar sauce, coleslaw</div><div class="desc-cn">经典他他酱、凉拌卷心菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Chicken &amp; Waffles</div><div class="name-cn">鸡肉华夫饼</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">buttermilk waffles, crispy coated chicken breast, maple brown butter, chili glaze</div><div class="desc-cn">酪乳华夫饼、脆皮鸡胸肉、枫糖焦化黄油、辣椒釉汁</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">FAVOURITES <span class="cn">人气最爱</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Mussels</div><div class="name-cn">乔氏青口贻贝</div></div><div class="item-price">32</div></div><div class="item-desc"><div class="desc-en">coconut milk, lemongrass, chipotle, cilantro, garlic focaccia</div><div class="desc-cn">椰奶、柠檬草、墨西哥烟椒、香菜、蒜香佛卡夏</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Seafood Bowl</div><div class="name-cn">海鲜碗</div></div><div class="item-price">33</div></div><div class="item-desc"><div class="desc-en">market fish, mussels, clams, tomato broth, jasmine rice, grilled bread</div><div class="desc-cn">时令鱼、贻贝、蛤蜊、番茄汤底、茉莉香米、烤面包</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Poké Bowl</div><div class="name-cn">夏威夷拌饭碗</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">albacore tuna, jasmine rice, mango, avocado, edamame, pickled onion, miso aïoli, tempura crisps</div><div class="desc-cn">长鳍金枪鱼、茉莉香米、芒果、牛油果、毛豆、腌洋葱、味噌蒜泥蛋黄酱、天妇罗脆片</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Prawn &amp; Clam Linguine</div><div class="name-cn">大虾蛤蜊意大利面</div></div><div class="item-price">36</div></div><div class="item-desc"><div class="desc-en">saffron, cream, fennel, leek, herb breadcrumbs</div><div class="desc-cn">藏红花、奶油、茴香、韭葱、香草面包糠</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">GRILLED FRESH FISH &amp; SHELLFISH <span class="cn">新鲜烤鱼及贝类</span></h3>
+                <p class="fade-in-up" style="text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 20px;">
+                    All fish are hand cut at Joe's and served with fresh vegetables &amp; roasted new crop potatoes. All shellfish are served with jasmine rice &amp; fresh vegetables.
+                    <br><span class="cn" style="color: rgba(255,255,255,0.4);">所有鱼类均在餐厅现切，配新鲜蔬菜及烤新鲜小土豆。所有贝类配茉莉香米及新鲜蔬菜。</span>
+                </p>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Grilled Duo of Fresh Fish <span style="text-transform:none; font-size:0.8rem; color:var(--text-secondary);">(two great varieties)</span></div><div class="name-cn">双拼新鲜烤鱼 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4);">(两种时令鱼类)</span></div></div><div class="item-price" style="font-size:0.95rem;">MP / 时价</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Nova Scotia Lobster <span style="text-transform:none; font-size:0.8rem; color:var(--text-secondary);">(1.5 lb)</span></div><div class="name-cn">新斯科舍龙虾 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4);">(1.5磅)</span></div></div><div class="item-price" style="font-size:0.95rem;">MP / 时价</div></div><div class="item-desc"><div class="desc-en">drawn butter</div><div class="desc-cn">配融化黄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Steelhead Trout</div><div class="name-cn">钢头鳟鱼</div></div><div class="item-price">41</div></div><div class="item-desc"><div class="desc-en">tomato, leek, herb butter</div><div class="desc-cn">番茄、韭葱、香草黄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Ling Cod</div><div class="name-cn">岩鳕</div></div><div class="item-price">44</div></div><div class="item-desc"><div class="desc-en">blackened, pico de gallo</div><div class="desc-cn">黑椒焦烤、墨西哥鲜莎莎酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Arctic Char</div><div class="name-cn">北极红点鲑</div></div><div class="item-price">44</div></div><div class="item-desc"><div class="desc-en">caramelized lemon, extra virgin olive oil</div><div class="desc-cn">焦糖柠檬、特级初榨橄榄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Spring Salmon</div><div class="name-cn">春季三文鱼</div></div><div class="item-price">48</div></div><div class="item-desc"><div class="desc-en">lemon beurre blanc</div><div class="desc-cn">柠檬白黄油酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Prawns</div><div class="name-cn">特大虾</div></div><div class="item-price">53</div></div><div class="item-desc"><div class="desc-en">parsley garlic butter</div><div class="desc-cn">欧芹蒜香黄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Scallops</div><div class="name-cn">特大扇贝</div></div><div class="item-price">65</div></div><div class="item-desc"><div class="desc-en">lemon beurre blanc</div><div class="desc-cn">柠檬白黄油酱</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">FRESH OYSTERS <span class="cn">新鲜生蚝</span></h3>
+                <div class="fade-in-up" style="text-align:center; color: var(--text-secondary); margin-bottom: 25px;">
+                    <span style="font-family:var(--font-heading); color:var(--accent-gold); font-size:1.3rem;">4.35 </span> ea / 每只
+                    <p style="font-size: 0.85rem; margin-top: 5px;">Served icy cold on the half shell with classic cocktail sauce, spicy ponzu, mignonette, horseradish &amp; lemon.</p>
+                    <p class="cn" style="font-size: 0.8rem; margin-top: 2px; color:rgba(255,255,255,0.4);">带壳冰镇供应，配经典鸡尾酱、香辣柚子醋、米葱醋汁、辣根及柠檬。</p>
+                </div>
+                <div class="fade-in-up" style="display:flex; justify-content: space-around; gap: 10px;">
+                    <div style="flex: 1; text-align: center;">
+                        <h4 style="color:var(--accent-gold-light); font-family:var(--font-heading); margin-bottom: 12px; font-size: 1rem; letter-spacing: 1px;">WEST COAST <br><span class="cn" style="font-size:0.85rem; font-weight:normal; letter-spacing: normal;">西海岸品种</span></h4>
+                        <ul style="list-style:none; padding:0; color:var(--text-secondary); font-size:0.85rem; line-height: 2;">
+                            <li>Joe's Gold – Read Island</li>
+                            <li>Gem – Read Island</li>
+                            <li>Sawmill Bay – Read Island</li>
+                            <li>Kusshi – Baynes Sound</li>
+                        </ul>
+                    </div>
+                    <div style="width: 1px; background: var(--divider-color);"></div>
+                    <div style="flex: 1; text-align: center;">
+                        <h4 style="color:var(--accent-gold-light); font-family:var(--font-heading); margin-bottom: 12px; font-size: 1rem; letter-spacing: 1px;">EAST COAST <br><span class="cn" style="font-size:0.85rem; font-weight:normal; letter-spacing: normal;">东海岸品种</span></h4>
+                        <ul style="list-style:none; padding:0; color:var(--text-secondary); font-size:0.85rem; line-height: 2;">
+                            <li>Beau Soleil – NB</li>
+                            <li>Village Bay – NB</li>
+                            <li>Malpeque – PEI</li>
+                            <li>Shiny Sea – PEI</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SOUPS <span class="cn">汤品</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">New England Clam Chowder</div><div class="name-cn">新英格兰蛤蜊浓汤</div></div><div class="item-price">16</div></div><div class="item-desc"><div class="desc-en">cream, bacon, thyme</div><div class="desc-cn">奶油、培根、百里香</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Roasted Leek &amp; Tomato</div><div class="name-cn">烤韭葱番茄汤</div></div><div class="item-price">14</div></div><div class="item-desc"><div class="desc-en">crispy basil</div><div class="desc-cn">脆炸罗勒</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Lobster Bisque</div><div class="name-cn">龙虾浓汤</div></div><div class="item-price">20</div></div><div class="item-desc"><div class="desc-en">lobster meat, brandy, cream</div><div class="desc-cn">龙虾肉、白兰地、奶油</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SALADS <span class="cn">沙拉</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Dotty's Chopped Salad</div><div class="name-cn">多蒂碎沙拉</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">chicken, apple, pecans, dried cranberries, grapes, blue cheese</div><div class="desc-cn">鸡肉、苹果、山核桃、蔓越莓干、葡萄、蓝纹芝士</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Classic Brown Derby Cobb</div><div class="name-cn">经典布朗德比科布沙拉</div></div><div class="item-price">26</div></div><div class="item-desc"><div class="desc-en">chicken, blue cheese, bacon, tomato, egg, avocado</div><div class="desc-cn">鸡肉、蓝纹芝士、培根、番茄、鸡蛋、牛油果</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Iceberg Wedge</div><div class="name-cn">冰山楔形沙拉</div></div><div class="item-price">25</div></div><div class="item-desc"><div class="desc-en">diced tomato, double smoked bacon, blue cheese dressing</div><div class="desc-cn">番茄丁、双重烟熏培根、蓝纹芝士酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Seafood Caesar</div><div class="name-cn">乔氏海鲜凯撒沙拉</div></div><div class="item-price">36</div></div><div class="item-desc"><div class="desc-en">chilled marinated mussels and clams, grilled steelhead, prawns, crisp romaine, focaccia croutons, grana padano parmesan</div><div class="desc-cn">冷腌贻贝与蛤蜊、烤钢头鳟、大虾、脆爽罗马生菜、佛卡夏面包丁、格拉纳帕达诺芝士</div></div></div>
+                </div>
+
+                <!-- BLUE PLATE SPECIALS -->
+                <div class="item-special fade-in-up mt-5" style="border-width: 2px;">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">BLUE PLATE SPECIALS</h3>
+                            <h4 class="name-cn">每日特选套餐</h4>
+                        </div>
+                        <div class="item-price">19</div>
+                    </div>
+                    <p style="text-align:center; font-style:italic; font-size: 0.85rem; color:var(--text-secondary); margin-bottom: 20px;">
+                        Five days a week (while quantities last) <span class="cn" style="font-style:normal; margin-left: 6px;">每周五天供应（售完为止）</span>
+                    </p>
+                    
+                    <div style="font-size: 0.9rem; line-height: 1.8; margin-bottom: 20px;">
+                        <div style="display:flex; justify-content:space-between; border-bottom: 1px dotted rgba(255,255,255,0.1); padding-bottom: 6px; margin-bottom: 6px;">
+                            <span style="color:var(--accent-gold-light); font-family:var(--font-heading);">Monday <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">周一</span></span>
+                            <span style="text-align:right;">Prawn Linguine <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">大虾意大利面</span></span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; border-bottom: 1px dotted rgba(255,255,255,0.1); padding-bottom: 6px; margin-bottom: 6px;">
+                            <span style="color:var(--accent-gold-light); font-family:var(--font-heading);">Tuesday <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">周二</span></span>
+                            <span style="text-align:right;">Chicken Piccata <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">柠檬黄油鸡排</span></span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; border-bottom: 1px dotted rgba(255,255,255,0.1); padding-bottom: 6px; margin-bottom: 6px;">
+                            <span style="color:var(--accent-gold-light); font-family:var(--font-heading);">Wednesday <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">周三</span></span>
+                            <span style="text-align:right;">Panko Crusted Pacific Cod <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">日式海鲜脆皮太平洋鳕鱼</span></span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; border-bottom: 1px dotted rgba(255,255,255,0.1); padding-bottom: 6px; margin-bottom: 6px;">
+                            <span style="color:var(--accent-gold-light); font-family:var(--font-heading);">Thursday <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">周四</span></span>
+                            <span style="text-align:right;">Blackened Chicken Linguine <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">黑椒烤鸡意大利面</span></span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; padding-bottom: 4px;">
+                            <span style="color:var(--accent-gold-light); font-family:var(--font-heading);">Friday <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">周五</span></span>
+                            <span style="text-align:right;">Thai BBQ Chicken <span class="cn" style="font-family:var(--font-cn); color:rgba(255,255,255,0.5); font-size:0.8rem; margin-left: 4px;">泰式烧烤鸡</span></span>
+                        </div>
+                    </div>
+
+                    <div style="background: rgba(0,0,0,0.25); padding: 18px; border-radius: 8px; text-align: center;">
+                        <p style="color: var(--accent-gold); font-size: 0.95rem; margin-bottom: 4px; font-weight: 500;">Add an Appetizer or Dessert to your Blue Plate Special:</p>
+                        <p class="cn" style="font-size: 0.85rem; color: var(--text-primary); margin-bottom: 12px;">可为每日特选套餐加配前菜或甜点：</p>
+                        
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 2px;">
+                            <span style="font-style:italic;">Appetizers:</span> Bowl of New England Clam Chowder / Mixed Greens
+                        </p>
+                        <p class="cn" style="color:rgba(255,255,255,0.4); font-size: 0.8rem; margin-bottom: 10px;">前菜选项： 新英格兰蛤蜊浓汤一碗 / 混合生菜沙拉</p>
+                        
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 2px;">
+                            <span style="font-style:italic;">Desserts:</span> Vanilla Crème Brûlée / Traditional Tiramisu
+                        </p>
+                        <p class="cn" style="color:rgba(255,255,255,0.4); font-size: 0.8rem; margin-bottom: 15px;">甜点选项： 香草焦糖布丁 / 传统提拉米苏</p>
+                        
+                        <p style="color: var(--accent-gold-light); font-size: 0.9rem; font-family: var(--font-heading);">
+                            2 courses add $11.00 or 3 courses add $14.00
+                        </p>
+                        <p class="cn" style="color: var(--text-primary); font-family: var(--font-cn); font-size: 0.85rem; margin-top:2px;">
+                            两道菜加 $11.00 / 三道菜加 $14.00
+                        </p>
+                    </div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">EXTRAS <span class="cn">配菜</span></h3>
+                <div class="menu-items-list fade-in-up" style="gap: 15px;">
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Chop House Onion Rings</div><div class="name-cn" style="font-size:0.9rem;">扒房洋葱圈</div></div><div class="item-price" style="font-size:1rem;">17</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">French Fries</div><div class="name-cn" style="font-size:0.9rem;">炸薯条</div></div><div class="item-price" style="font-size:1rem;">14</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Truffle Parmesan Fries</div><div class="name-cn" style="font-size:0.9rem;">松露帕玛森薯条</div></div><div class="item-price" style="font-size:1rem;">17</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Sweet Potato Fries</div><div class="name-cn" style="font-size:0.9rem;">甜薯条</div></div><div class="item-price" style="font-size:1rem;">15</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Sautéed Mushrooms</div><div class="name-cn" style="font-size:0.9rem;">炒蘑菇</div></div><div class="item-price" style="font-size:1rem;">16</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Macaroni &amp; Cheese</div><div class="name-cn" style="font-size:0.9rem;">芝士通心粉</div></div><div class="item-price" style="font-size:1rem;">18</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Jumbo Tiger Prawns</div><div class="name-cn" style="font-size:0.9rem;">特大虎虾</div></div><div class="item-price" style="font-size:1rem;">32</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Jumbo Scallops</div><div class="name-cn" style="font-size:0.9rem;">特大扇贝</div></div><div class="item-price" style="font-size:1rem;">33</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Half Lobster</div><div class="name-cn" style="font-size:0.9rem;">半只龙虾</div></div><div class="item-price" style="font-size:1rem;">49</div></div></div>
+                </div>
+
+                <div class="item-special fade-in-up mt-5">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">JOE'S SEAFOOD TOWER ON ICE</h3>
+                            <h4 class="name-cn">乔氏冰镇海鲜塔</h4>
+                        </div>
+                        <div class="item-price">165</div>
+                    </div>
+                    <div class="item-desc">
+                        <p class="desc-en">chilled Atlantic lobster, local oysters, marinated clams and mussels, scallop ceviche, albacore tuna crudo, chilled jumbo prawns</p>
+                        <p class="desc-cn">冷藏大西洋龙虾、本地生蚝、腌贻贝与蛤蜊、扇贝酸橘汁腌贝、长鳍金枪鱼刺身、冷藏特大虾</p>
+                    </div>
+                </div>
+
+                <div class="item-special fade-in-up">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">LOBSTER OIL</h3>
+                            <h4 class="name-cn">龙虾油</h4>
+                        </div>
+                        <div class="item-price">37</div>
+                    </div>
+                    <div class="item-desc">
+                        <p class="desc-en">Enhance your dishes at home with the delicate and rich flavours of Joe's Lobster Oil. (375ml)</p>
+                        <p class="desc-cn">在家中用乔氏龙虾油（375ml）为您的菜肴增添细腻浓郁的风味。</p>
+                    </div>
+                </div>
+
+                <div class="policy-box fade-in-up mt-5">
+                    <p class="desc-en" style="font-style: italic; text-align: center;">Joe Fortes is a proud partner of Ocean Wise and is committed to sustainable seafood options that support healthy oceans.</p>
+                    <p class="desc-cn" style="font-style: italic; text-align: center; margin-bottom: 20px;">乔·福蒂斯餐厅是 Ocean Wise 的骄傲合作伙伴，致力于提供支持海洋可持续发展的海鲜选择。</p>
+                    
+                    <p class="desc-en" style="font-style: italic; font-size: 0.8rem;">The consumption of raw oysters poses an increased risk of foodborne illness. A cooking step is needed to eliminate potential bacterial or viral contamination. Consuming raw or undercooked food may increase your risk of foodborne illness. — Vancouver Medical Health Officer</p>
+                    <p class="desc-cn" style="font-style: italic; font-size: 0.75rem; margin-bottom: 0;">食用生蚝会增加感染食源性疾病的风险，需经烹饪方可消除潜在细菌或病毒污染。食用生食或未熟食物可能增加患病风险。——温哥华卫生官员</p>
+                </div>
+
+                <div class="fade-in-up mt-5" style="text-align: center; color: var(--text-secondary); padding: 20px 0; border-top: 1px dashed var(--divider-color);">
+                    <p style="font-family: var(--font-heading); color: var(--accent-gold); font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 4px;">Culinary Director: Wayne Sych | Executive Chef: Ryan Green | Executive Sous Chef: Jamie Ristau</p>
+                    <p class="cn" style="font-family: var(--font-cn); font-size: 0.8rem; margin-bottom: 10px; color: rgba(255,255,255,0.4);">烹饪总监：Wayne Sych | 行政主厨：Ryan Green | 行政副厨：Jamie Ristau</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">October 2025 <span class="cn" style="font-style: normal; margin-left:8px;">2025年10月</span></p>
+                </div>
+
+                <div class="footer-spacer"></div>
+            </section>
+            <!-- --- MENU 6: DINNER --- -->
+            <section class="menu-page" id="menu-6">
+                <div class="category-header fade-in">
+                    <h2 class="cat-title-en">DINNER</h2>
+                    <h3 class="cat-title-cn">晚餐</h3>
+                    <div class="subtitle" style="margin-top: 8px; font-size: 0.95rem; color: var(--accent-gold); letter-spacing: 2px;">
+                        Welcome to Dinner — 4:00 to 11:00 <span class="cn" style="margin-left: 8px; font-size: 0.85rem; letter-spacing: normal;">欢迎光临 — 下午4时至晚上11时</span>
+                    </div>
+                    <div class="divider"></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up">CHILLED <span class="cn">冷盘</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Classic Caesar</div><div class="name-cn">乔氏经典凯撒沙拉</div></div><div class="item-price">19</div></div><div class="item-desc"><div class="desc-en">crisp romaine, focaccia croutons, grana padano parmesan</div><div class="desc-cn">脆爽罗马生菜、佛卡夏面包丁、格拉纳帕达诺芝士</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Tomato &amp; Beet Salad</div><div class="name-cn">番茄甜菜沙拉</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">heirloom tomatoes, pickled golden beets, feta, cucumber, mint, white balsamic dressing</div><div class="desc-cn">传家宝番茄、腌渍金甜菜、菲达芝士、黄瓜、薄荷、白巴萨米克醋汁</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Beef Carpaccio</div><div class="name-cn">牛肉薄片生食</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">grainy mustard, roasted garlic, grana padano parmesan, crispy capers, herb crostinis</div><div class="desc-cn">粗粒芥末、烤大蒜、格拉纳帕达诺芝士、脆炸酸豆、香草烤面包片</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Jumbo Tiger Prawn Cocktail</div><div class="name-cn">特大虎虾鸡尾杯</div></div><div class="item-price">30</div></div><div class="item-desc"><div class="desc-en">fresh horseradish, cocktail sauce</div><div class="desc-cn">新鲜辣根、鸡尾酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Steak Tartare</div><div class="name-cn">牛肉他他</div></div><div class="item-price">28</div></div><div class="item-desc"><div class="desc-en">hand chopped filet mignon, herb crostinis</div><div class="desc-cn">手切菲力牛肉、香草烤面包片</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">HOT <span class="cn">热食</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crispy Fried Local Oysters</div><div class="name-cn">脆炸本地生蚝</div></div><div class="item-price">23</div></div><div class="item-desc"><div class="desc-en">Joe's classic tartar sauce</div><div class="desc-cn">乔氏经典他他酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Oysters Rockefeller</div><div class="name-cn">洛克菲勒烤生蚝</div></div><div class="item-price">33</div></div><div class="item-desc"><div class="desc-en">local oysters, spinach, pernod, hollandaise</div><div class="desc-cn">本地生蚝、菠菜、法国茴香酒、荷兰酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crab Cake</div><div class="name-cn">蟹饼</div></div><div class="item-price">30</div></div><div class="item-desc"><div class="desc-en">pan fried, lemon-basil aïoli</div><div class="desc-cn">煎制、柠檬罗勒蒜泥蛋黄酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Crispy Calamari</div><div class="name-cn">脆炸鱿鱼圈</div></div><div class="item-price">24</div></div><div class="item-desc"><div class="desc-en">chilis, sun-dried tomato aïoli</div><div class="desc-cn">辣椒、日晒番茄蒜泥蛋黄酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Mussels</div><div class="name-cn">乔氏青口贻贝</div></div><div class="item-price">32</div></div><div class="item-desc"><div class="desc-en">coconut milk, lemongrass, chipotle, cilantro, garlic focaccia</div><div class="desc-cn">椰奶、柠檬草、墨西哥烟椒、香菜、蒜香佛卡夏</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Cajun Crab &amp; Corn Fritters</div><div class="name-cn">卡真蟹肉玉米炸饼</div></div><div class="item-price">25</div></div><div class="item-desc"><div class="desc-en">old bay spice, roasted jalapeño aïoli</div><div class="desc-cn">老湾香料、烤哈拉贝纽辣椒蒜泥蛋黄酱</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SOUPS <span class="cn">汤品</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">New England Clam Chowder</div><div class="name-cn">新英格兰蛤蜊浓汤</div></div><div class="item-price">16</div></div><div class="item-desc"><div class="desc-en">cream, bacon, thyme</div><div class="desc-cn">奶油、培根、百里香</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Roasted Leek &amp; Tomato</div><div class="name-cn">烤韭葱番茄汤</div></div><div class="item-price">14</div></div><div class="item-desc"><div class="desc-en">crispy basil</div><div class="desc-cn">脆炸罗勒</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Lobster Bisque</div><div class="name-cn">龙虾浓汤</div></div><div class="item-price">20</div></div><div class="item-desc"><div class="desc-en">lobster meat, brandy, cream</div><div class="desc-cn">龙虾肉、白兰地、奶油</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">SALADS <span class="cn">沙拉</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Dotty's Chopped Salad</div><div class="name-cn">多蒂碎沙拉</div></div><div class="item-price">27</div></div><div class="item-desc"><div class="desc-en">chicken, apple, pecans, dried cranberries, grapes, blue cheese</div><div class="desc-cn">鸡肉、苹果、山核桃、蔓越莓干、葡萄、蓝纹芝士</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Classic Brown Derby Cobb</div><div class="name-cn">经典布朗德比科布沙拉</div></div><div class="item-price">26</div></div><div class="item-desc"><div class="desc-en">chicken, blue cheese, bacon, tomato, egg, avocado</div><div class="desc-cn">鸡肉、蓝纹芝士、培根、番茄、鸡蛋、牛油果</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Iceberg Wedge</div><div class="name-cn">冰山楔形沙拉</div></div><div class="item-price">25</div></div><div class="item-desc"><div class="desc-en">diced tomato, double smoked bacon, blue cheese dressing</div><div class="desc-cn">番茄丁、双重烟熏培根、蓝纹芝士酱</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">FRESH OYSTERS <span class="cn">新鲜生蚝</span></h3>
+                <div class="fade-in-up" style="text-align:center; color: var(--text-secondary); margin-bottom: 25px;">
+                    <span style="font-family:var(--font-heading); color:var(--accent-gold); font-size:1.3rem;">4.35 </span> ea / 每只
+                    <p style="font-size: 0.85rem; margin-top: 5px;">Served icy cold on the half shell with classic cocktail sauce, spicy ponzu, mignonette, horseradish &amp; lemon.</p>
+                    <p class="cn" style="font-size: 0.8rem; margin-top: 2px; color:rgba(255,255,255,0.4);">带壳冰镇供应，配经典鸡尾酱、香辣柚子醋、米葱醋汁、辣根及柠檬。</p>
+                </div>
+                <div class="fade-in-up" style="display:flex; justify-content: space-around; gap: 10px;">
+                    <div style="flex: 1; text-align: center;">
+                        <h4 style="color:var(--accent-gold-light); font-family:var(--font-heading); margin-bottom: 12px; font-size: 1rem; letter-spacing: 1px;">WEST COAST <br><span class="cn" style="font-size:0.85rem; font-weight:normal; letter-spacing: normal;">西海岸品种</span></h4>
+                        <ul style="list-style:none; padding:0; color:var(--text-secondary); font-size:0.85rem; line-height: 2;">
+                            <li>Joe's Gold – Read Island</li>
+                            <li>Gem – Read Island</li>
+                            <li>Sawmill Bay – Read Island</li>
+                            <li>Kusshi – Baynes Sound</li>
+                        </ul>
+                    </div>
+                    <div style="width: 1px; background: var(--divider-color);"></div>
+                    <div style="flex: 1; text-align: center;">
+                        <h4 style="color:var(--accent-gold-light); font-family:var(--font-heading); margin-bottom: 12px; font-size: 1rem; letter-spacing: 1px;">EAST COAST <br><span class="cn" style="font-size:0.85rem; font-weight:normal; letter-spacing: normal;">东海岸品种</span></h4>
+                        <ul style="list-style:none; padding:0; color:var(--text-secondary); font-size:0.85rem; line-height: 2;">
+                            <li>Beau Soleil – NB</li>
+                            <li>Village Bay – NB</li>
+                            <li>Malpeque – PEI</li>
+                            <li>Shiny Sea – PEI</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">JOE'S CLASSICS <span class="cn">乔氏经典</span></h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Fish &amp; Chips</div><div class="name-cn">炸鱼薯条</div></div><div class="item-price">29</div></div><div class="item-desc"><div class="desc-en">classic tartar sauce, coleslaw</div><div class="desc-cn">经典他他酱、凉拌卷心菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Joe's Fresh Seafood Cioppino</div><div class="name-cn">乔氏鲜味海鲜意式番茄汤</div></div><div class="item-price">45</div></div><div class="item-desc"><div class="desc-en">jumbo prawn, scallops, calamari, clams, mussels, fresh fish</div><div class="desc-cn">特大虾、扇贝、鱿鱼、蛤蜊、贻贝、鲜鱼</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Salmon Wellington</div><div class="name-cn">三文鱼惠灵顿酥皮</div></div><div class="item-price">56</div></div><div class="item-desc"><div class="desc-en">spring salmon, shrimp, mushroom duxelles, golden puff pastry, tarragon butter</div><div class="desc-cn">春季三文鱼、鲜虾、蘑菇泥、金色酥皮、龙蒿黄油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Miso Marinated Sablefish</div><div class="name-cn">味噌腌银鳕鱼</div></div><div class="item-price">56</div></div><div class="item-desc"><div class="desc-en">sesame quinoa, mushrooms, edamame, kale, sweet soy</div><div class="desc-cn">芝麻藜麦、蘑菇、毛豆、羽衣甘蓝、甜豉油</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Roasted Chicken Breast</div><div class="name-cn">烤鸡胸肉</div></div><div class="item-price">40</div></div><div class="item-desc"><div class="desc-en">local free range, fingerling potatoes, pancetta, brussels sprouts, honey glaze</div><div class="desc-cn">本地散养、小指土豆、意大利培根、球芽甘蓝、蜂蜜釉汁</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Seafood Linguine</div><div class="name-cn">海鲜意大利面</div></div><div class="item-price">56</div></div><div class="item-desc"><div class="desc-en">jumbo prawns, seared scallops, mushrooms, peas, white wine cream sauce</div><div class="desc-cn">特大虾、煎扇贝、蘑菇、豌豆、白葡萄酒奶油酱</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Potato Gnocchi</div><div class="name-cn">土豆疙瘩</div></div><div class="item-price">31</div></div><div class="item-desc"><div class="desc-en">roasted fennel, tomato sauce, mascarpone cheese, crispy basil</div><div class="desc-cn">烤茴香、番茄酱、马斯卡彭芝士、脆炸罗勒</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">STEAKS &amp; CHOPS <span class="cn">扒类及猪排</span></h3>
+                <p class="fade-in-up" style="text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 20px;">
+                    All steaks are aged a minimum of 28 days.
+                    <br><span class="cn" style="color: rgba(255,255,255,0.4);">所有牛排最少熟成28天。</span>
+                </p>
+
+                <div class="policy-box fade-in-up mt-5" style="border-width: 1px; padding: 15px; text-align: center; margin-bottom: 25px;">
+                    <h4 style="font-size: 1rem; margin-bottom: 12px; letter-spacing: 1px;">CHEF'S STEAK DONENESS GUIDE <span class="cn" style="font-size: 0.85rem; font-weight: normal; margin-left: 6px; letter-spacing: normal;">主厨牛排熟度指南</span></h4>
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.8rem; text-align: left;">
+                        <div style="background: rgba(255,255,255,0.03); padding: 8px 10px; border-radius: 4px;">
+                            <strong style="color:var(--accent-gold);">Blue <span class="cn" style="font-weight:normal; margin-left:4px;">极生</span></strong><br>
+                            <span style="color:var(--text-secondary); display:block; margin-top:2px;">quick sear, cold center</span>
+                            <span class="cn" style="color:rgba(255,255,255,0.5); display:block; margin-top:2px;">快速煎封，中心冰凉</span>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 8px 10px; border-radius: 4px;">
+                            <strong style="color:var(--accent-gold);">Rare <span class="cn" style="font-weight:normal; margin-left:4px;">一分熟</span></strong><br>
+                            <span style="color:var(--text-secondary); display:block; margin-top:2px;">very red, cool center</span>
+                            <span class="cn" style="color:rgba(255,255,255,0.5); display:block; margin-top:2px;">深红色，中心微凉</span>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 8px 10px; border-radius: 4px;">
+                            <strong style="color:var(--accent-gold);">Medium Rare <span class="cn" style="font-weight:normal; margin-left:4px;">三分熟</span></strong><br>
+                            <span style="color:var(--text-secondary); display:block; margin-top:2px;">red, warm center</span>
+                            <span class="cn" style="color:rgba(255,255,255,0.5); display:block; margin-top:2px;">红色，中心温热</span>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 8px 10px; border-radius: 4px;">
+                            <strong style="color:var(--accent-gold);">Medium <span class="cn" style="font-weight:normal; margin-left:4px;">五分熟</span></strong><br>
+                            <span style="color:var(--text-secondary); display:block; margin-top:2px;">pink center, hot</span>
+                            <span class="cn" style="color:rgba(255,255,255,0.5); display:block; margin-top:2px;">粉红色，中心热透</span>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 8px 10px; border-radius: 4px;">
+                            <strong style="color:var(--accent-gold);">Medium Well <span class="cn" style="font-weight:normal; margin-left:4px;">七分熟</span></strong><br>
+                            <span style="color:var(--text-secondary); display:block; margin-top:2px;">slightly pink center</span>
+                            <span class="cn" style="color:rgba(255,255,255,0.5); display:block; margin-top:2px;">略带粉红</span>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 8px 10px; border-radius: 4px;">
+                            <strong style="color:var(--accent-gold);">Well <span class="cn" style="font-weight:normal; margin-left:4px;">全熟</span></strong><br>
+                            <span style="color:var(--text-secondary); display:block; margin-top:2px;">cooked throughout, no pink</span>
+                            <span class="cn" style="color:rgba(255,255,255,0.5); display:block; margin-top:2px;">完全熟透，无粉红</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-items-list fade-in-up">
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Filet Mignon <span style="font-size:0.85rem; color:var(--text-secondary); text-transform:none; margin-left:4px;">(8 oz.)</span></div><div class="name-cn">菲力牛排 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4); text-transform:none; margin-left:4px;">（8盎司）</span></div></div><div class="item-price">71</div></div><div class="item-desc"><div class="desc-en">café de paris butter gratin, potato pavé, market vegetables</div><div class="desc-cn">巴黎咖啡黄油焗、土豆千层、时令蔬菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Sirloin Steak <span style="font-size:0.85rem; color:var(--text-secondary); text-transform:none; margin-left:4px;">(8 oz.)</span></div><div class="name-cn">西冷牛排 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4); text-transform:none; margin-left:4px;">（8盎司）</span></div></div><div class="item-price">49</div></div><div class="item-desc"><div class="desc-en">mashed potatoes, market vegetables</div><div class="desc-cn">薯蓉、时令蔬菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Pork Chop <span style="font-size:0.85rem; color:var(--text-secondary); text-transform:none; margin-left:4px;">(12 oz.)</span></div><div class="name-cn">猪排 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4); text-transform:none; margin-left:4px;">（12盎司）</span></div></div><div class="item-price">49</div></div><div class="item-desc"><div class="desc-en">center cut, soy citrus marinade, apple compote, mashed potatoes, market vegetables</div><div class="desc-cn">中心切块、豉油柑橘腌制、苹果酱、薯蓉、时令蔬菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">New York Striploin <span style="font-size:0.85rem; color:var(--text-secondary); text-transform:none; margin-left:4px;">(12 oz.)</span></div><div class="name-cn">纽约西冷 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4); text-transform:none; margin-left:4px;">（12盎司）</span></div></div><div class="item-price">72</div></div><div class="item-desc"><div class="desc-en">truffle parmesan fries, market vegetables</div><div class="desc-cn">松露帕玛森薯条、时令蔬菜</div></div></div>
+                    <div class="menu-item"><div class="item-header"><div class="item-name"><div class="name-en">Bone-In Rib Steak <span style="font-size:0.85rem; color:var(--text-secondary); text-transform:none; margin-left:4px;">(20 oz.)</span></div><div class="name-cn">带骨肋眼牛排 <span style="font-size:0.8rem; color:rgba(255,255,255,0.4); text-transform:none; margin-left:4px;">（20盎司）</span></div></div><div class="item-price">102</div></div><div class="item-desc"><div class="desc-en">bacon horseradish mashed potatoes, market vegetables</div><div class="desc-cn">培根辣根薯蓉、时令蔬菜</div></div></div>
+                </div>
+
+                <div class="fade-in-up mt-5" style="text-align: center; border-bottom: 1px dotted var(--divider-color); padding-bottom: 20px;">
+                    <h4 style="color: var(--accent-gold-light); font-family: var(--font-heading); font-size: 1.1rem; margin-bottom: 10px;">STEAK SAUCES — $6 each <span class="cn" style="font-family: var(--font-cn); font-weight: normal; font-size: 0.95rem; margin-left:8px; color:var(--text-primary);">牛排酱汁 — 每份 $6</span></h4>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.8;">
+                        Cabernet Jus <span class="cn" style="margin: 0 4px; color:rgba(255,255,255,0.3);">赤霞珠肉汁</span> | 
+                        Joe's Steak Sauce <span class="cn" style="margin: 0 4px; color:rgba(255,255,255,0.3);">乔氏牛排酱</span> | 
+                        Peppercorn <span class="cn" style="margin: 0 4px; color:rgba(255,255,255,0.3);">黑椒酱</span> | 
+                        Béarnaise <span class="cn" style="margin: 0 4px; color:rgba(255,255,255,0.3);">伯纳西酱</span>
+                    </p>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">
+                    FAMILY STYLE <span style="text-transform:none; font-size:0.8rem; font-style:italic; color:var(--text-secondary); margin-left:6px; font-family:var(--font-body); font-weight:normal;">(designed for sharing)</span> 
+                    <span class="cn">家庭分享拼盘</span>
+                </h3>
+                <div class="menu-items-list fade-in-up">
+                    <div class="item-special" style="border-width: 1px;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <h3 class="name-en">West Coast Platter</h3>
+                                <h4 class="name-cn">西海岸拼盘</h4>
+                            </div>
+                            <div class="item-price">225</div>
+                        </div>
+                        <div class="item-desc">
+                            <p class="desc-en">1.5lb lobster, snow crab, grilled steelhead, jumbo scallops &amp; prawns, oysters rockefeller, steamed mussels</p>
+                            <p class="desc-cn">1.5磅龙虾、雪蟹、烤钢头鳟、特大扇贝及大虾、洛克菲勒生蚝、清蒸贻贝</p>
+                        </div>
+                    </div>
+                    
+                    <div class="item-special" style="border-width: 1px;">
+                        <div class="item-header">
+                            <div class="item-name">
+                                <h3 class="name-en">Surf &amp; Turf Platter</h3>
+                                <h4 class="name-cn">海陆双拼盘</h4>
+                            </div>
+                            <div class="item-price">265</div>
+                        </div>
+                        <div class="item-desc">
+                            <p class="desc-en">12oz New York striploin, 1.5lb lobster, snow crab, jumbo scallops &amp; prawns, mushrooms</p>
+                            <p class="desc-cn">12盎司纽约西冷牛排、1.5磅龙虾、雪蟹、特大扇贝及大虾、蘑菇</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">ADD 'SURF TO YOUR TURF' <span class="cn">为您的牛排加配海鲜</span></h3>
+                <div class="menu-items-list fade-in-up" style="gap: 15px;">
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Two Tiger Prawns</div><div class="name-cn" style="font-size:0.9rem;">两只虎虾</div></div><div class="item-price" style="font-size:1rem;">19</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Four Tiger Prawns</div><div class="name-cn" style="font-size:0.9rem;">四只虎虾</div></div><div class="item-price" style="font-size:1rem;">32</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Jumbo Scallops</div><div class="name-cn" style="font-size:0.9rem;">特大扇贝</div></div><div class="item-price" style="font-size:1rem;">33</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Half Lobster</div><div class="name-cn" style="font-size:0.9rem;">半只龙虾</div></div><div class="item-price" style="font-size:1rem;">49</div></div></div>
+                </div>
+
+                <h3 class="wine-section-title fade-in-up mt-5">EXTRAS <span class="cn">配菜</span></h3>
+                <div class="menu-items-list fade-in-up" style="gap: 15px;">
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Chop House Onion Rings</div><div class="name-cn" style="font-size:0.9rem;">扒房洋葱圈</div></div><div class="item-price" style="font-size:1rem;">17</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">French Fries</div><div class="name-cn" style="font-size:0.9rem;">炸薯条</div></div><div class="item-price" style="font-size:1rem;">14</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Truffle Parmesan Fries</div><div class="name-cn" style="font-size:0.9rem;">松露帕玛森薯条</div></div><div class="item-price" style="font-size:1rem;">17</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Sweet Potato Fries</div><div class="name-cn" style="font-size:0.9rem;">甜薯条</div></div><div class="item-price" style="font-size:1rem;">15</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Sautéed Mushrooms</div><div class="name-cn" style="font-size:0.9rem;">炒蘑菇</div></div><div class="item-price" style="font-size:1rem;">16</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Steamed Asparagus</div><div class="name-cn" style="font-size:0.9rem;">清蒸芦笋</div></div><div class="item-price" style="font-size:1rem;">16</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Creamed Spinach</div><div class="name-cn" style="font-size:0.9rem;">奶油菠菜</div></div><div class="item-price" style="font-size:1rem;">16</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Macaroni &amp; Cheese</div><div class="name-cn" style="font-size:0.9rem;">芝士通心粉</div></div><div class="item-price" style="font-size:1rem;">18</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Potato Pavé</div><div class="name-cn" style="font-size:0.9rem;">土豆千层</div></div><div class="item-price" style="font-size:1rem;">13</div></div></div>
+                    <div class="menu-item"><div class="item-header" style="margin-bottom:0;"><div class="item-name"><div class="name-en" style="font-size:1rem;">Brussels Sprouts &amp; Crispy Pancetta</div><div class="name-cn" style="font-size:0.9rem;">球芽甘蓝配脆炸意大利培根</div></div><div class="item-price" style="font-size:1rem;">15</div></div></div>
+                </div>
+
+                <div class="item-special fade-in-up mt-5">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">JOE'S SEAFOOD TOWER ON ICE</h3>
+                            <h4 class="name-cn">乔氏冰镇海鲜塔</h4>
+                        </div>
+                        <div class="item-price">165</div>
+                    </div>
+                    <div class="item-desc">
+                        <p class="desc-en">chilled Atlantic lobster, local oysters, marinated clams and mussels, scallop ceviche, albacore tuna crudo, chilled jumbo prawns</p>
+                        <p class="desc-cn">冷藏大西洋龙虾、本地生蚝、腌贻贝与蛤蜊、扇贝酸橘汁腌贝、长鳍金枪鱼刺身、冷藏特大虾</p>
+                    </div>
+                </div>
+
+                <div class="item-special fade-in-up">
+                    <div class="item-header">
+                        <div class="item-name">
+                            <h3 class="name-en">LOBSTER OIL</h3>
+                            <h4 class="name-cn">龙虾油</h4>
+                        </div>
+                        <div class="item-price">37</div>
+                    </div>
+                    <div class="item-desc">
+                        <p class="desc-en">Enhance your dishes at home with the delicate and rich flavours of Joe's Lobster Oil. (375ml)</p>
+                        <p class="desc-cn">在家中用乔氏龙虾油（375ml）为您的菜肴增添细腻浓郁的风味。</p>
+                    </div>
+                </div>
+
+                <div class="policy-box fade-in-up mt-5">
+                    <p class="desc-en" style="font-style: italic; text-align: center;">Joe Fortes is a proud partner of Ocean Wise and is committed to sustainable seafood options that support healthy oceans.</p>
+                    <p class="desc-cn" style="font-style: italic; text-align: center; margin-bottom: 20px;">乔·福蒂斯餐厅是 Ocean Wise 的骄傲合作伙伴，致力于提供支持海洋可持续发展的海鲜选择。</p>
+                    
+                    <p class="desc-en" style="font-style: italic; font-size: 0.8rem;">The consumption of raw oysters poses an increased risk of foodborne illness. A cooking step is needed to eliminate potential bacterial or viral contamination. Consuming raw or undercooked food may increase your risk of foodborne illness. — Vancouver Medical Health Officer</p>
+                    <p class="desc-cn" style="font-style: italic; font-size: 0.75rem; margin-bottom: 0;">食用生蚝会增加感染食源性疾病的风险，需经烹饪方可消除潜在细菌或病毒污染。食用生食或未熟食物可能增加患病风险。——温哥华卫生官员</p>
+                </div>
+
+                <div class="fade-in-up mt-5" style="text-align: center; color: var(--text-secondary); padding: 20px 0; border-top: 1px dashed var(--divider-color);">
+                    <p style="font-family: var(--font-heading); color: var(--accent-gold); font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 4px;">Culinary Director: Wayne Sych | Executive Chef: Ryan Green | Executive Sous Chef: Jamie Ristau</p>
+                    <p class="cn" style="font-family: var(--font-cn); font-size: 0.8rem; margin-bottom: 10px; color: rgba(255,255,255,0.4);">烹饪总监：Wayne Sych | 行政主厨：Ryan Green | 行政副厨：Jamie Ristau</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">October 2025 <span class="cn" style="font-style: normal; margin-left:8px;">2025年10月</span></p>
+                </div>
+
+                <div class="footer-spacer"></div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
